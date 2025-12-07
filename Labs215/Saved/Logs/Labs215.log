@@ -2880,3 +2880,391 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2025.12.07-22.05.57:889][ 76]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 8460.295898
 [2025.12.07-22.05.58:889][ 79]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2025.12.07-22.05.58:889][ 79]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 8460.966797, Update Interval: 306.711029
+[2025.12.07-22.06.38:119][345]Cmd: TRANSACTION UNDO
+[2025.12.07-22.06.38:120][345]LogEditorTransaction: Undo Create Pin Link
+[2025.12.07-22.06.43:817][448]LogUObjectHash: Compacting FUObjectHashTables data took   4.64ms
+[2025.12.07-22.06.44:874][448]LogSlate: Window 'Save Content' being destroyed
+[2025.12.07-22.06.50:613][673]LogUObjectHash: Compacting FUObjectHashTables data took   2.23ms
+[2025.12.07-22.06.56:262][845]LogUObjectHash: Compacting FUObjectHashTables data took   2.58ms
+[2025.12.07-22.06.57:612][845]LogSlate: Window 'Save Content' being destroyed
+[2025.12.07-22.06.57:751][845]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-22.06.57:904][845]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2025.12.07-22.06.57:922][845]LogSavePackage: Moving output files for package: /Game/Exercise04/Exercise04LVL
+[2025.12.07-22.06.57:923][845]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise04LVLC8B5695841F576849DDB799B6471E1F4.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise04/Exercise04LVL.umap'
+[2025.12.07-22.06.57:932][845]LogFileHelpers: All files are already saved.
+[2025.12.07-22.06.57:935][845]LogFileHelpers: Saving map 'Exercise04LVL' took 0.106
+[2025.12.07-22.06.57:953][845]LogFileHelpers: InternalPromptForCheckoutAndSave took 202.273 ms (total: 4.34 sec)
+[2025.12.07-22.06.58:017][845]LogContentValidation: Display: Starting to validate 1 assets
+[2025.12.07-22.06.58:017][845]LogContentValidation: Enabled validators:
+[2025.12.07-22.06.58:017][845]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-22.06.58:017][845]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-22.06.58:017][845]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-22.06.58:017][845]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-22.06.58:017][845]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-22.06.58:017][845]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-22.06.58:018][845]AssetCheck: /Game/Exercise04/Exercise04LVL Validating asset
+[2025.12.07-22.07.08:849][167]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2025.12.07-22.07.08:875][167]LogContentBrowser: Creating deferred item: NewFolder
+[2025.12.07-22.07.08:916][169]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2025.12.07-22.07.12:182][185]LogContentBrowser: Attempting asset rename: NewFolder -> NewFolder
+[2025.12.07-22.07.12:184][185]LogContentBrowser: End creating deferred item NewFolder
+[2025.12.07-22.07.19:528][324]LogContentBrowser: Attempting asset rename: NewFolder -> BPGuide
+[2025.12.07-22.07.57:141][601]LogSlate: Window 'Pick Parent Class' being destroyed
+[2025.12.07-22.07.57:176][601]LogContentBrowser: Deferred new asset file creation: NewBlueprint
+[2025.12.07-22.07.57:192][601]LogContentBrowser: Creating deferred item: NewBlueprint
+[2025.12.07-22.07.57:199][601]LogAutomationController: Ignoring very large delta of 8.39 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-22.07.57:256][603]LogContentBrowser: Renaming the item being created (Deferred Item: NewBlueprint).
+[2025.12.07-22.08.04:613][665]LogContentBrowser: Attempting asset rename: NewBlueprint -> NewBlueprint
+[2025.12.07-22.08.04:640][665]LogContentBrowser: End creating deferred item NewBlueprint
+[2025.12.07-22.08.15:210][869]LogContentBrowser: Attempting asset rename: NewBlueprint -> BP_HUD_Timer
+[2025.12.07-22.08.15:744][869]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-22.08.15:745][869]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Exercise04/04-01/BP_HUD_Timer] ([2] browsable assets)...
+[2025.12.07-22.08.15:745][869]OBJ SavePackage: Finished generating thumbnails for package [/Game/Exercise04/04-01/BP_HUD_Timer]
+[2025.12.07-22.08.15:758][869]LogSavePackage: Moving output files for package: /Game/Exercise04/04-01/BP_HUD_Timer
+[2025.12.07-22.08.15:758][869]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/BP_HUD_TimerFA820E244F036E126DA767A05B17DDD1.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise04/04-01/BP_HUD_Timer.uasset'
+[2025.12.07-22.08.15:772][869]LogFileHelpers: InternalPromptForCheckoutAndSave took 27.578 ms (total: 4.37 sec)
+[2025.12.07-22.08.15:832][869]LogUObjectHash: Compacting FUObjectHashTables data took   1.68ms
+[2025.12.07-22.08.15:886][869]LogUObjectHash: Compacting FUObjectHashTables data took   1.43ms
+[2025.12.07-22.08.15:920][869]LogUObjectHash: Compacting FUObjectHashTables data took   1.00ms
+[2025.12.07-22.08.16:024][869]LogContentValidation: Display: Starting to validate 1 assets
+[2025.12.07-22.08.16:024][869]LogContentValidation: Enabled validators:
+[2025.12.07-22.08.16:024][869]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-22.08.16:024][869]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-22.08.16:024][869]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-22.08.16:024][869]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-22.08.16:024][869]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-22.08.16:024][869]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-22.08.16:024][869]AssetCheck: /Game/Exercise04/04-01/BP_HUD_Timer Validating asset
+[2025.12.07-22.08.16:089][869]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/SourceControl/UncontrolledChangelists.json
+[2025.12.07-22.41.01:217][923]LogAutomationController: Ignoring very large delta of 1951.84 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-22.41.50:626][ 72]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 10613.025391
+[2025.12.07-22.41.51:633][ 76]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.07-22.41.51:633][ 76]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 10613.703125, Update Interval: 310.591156
+[2025.12.07-22.41.59:782][105]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Exercise04/04-01/BP_HUD_Timer.BP_HUD_Timer
+[2025.12.07-22.41.59:782][105]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_11
+[2025.12.07-22.42.00:035][105]LogStreaming: Display: FlushAsyncLoading(1620): 1 QueuedPackages, 0 AsyncPackages
+[2025.12.07-22.42.19:381][798]LogSlate: Took 0.001902 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensedItalic.ttf' (160K)
+[2025.12.07-22.48.10:555][744]LogAutomationController: Ignoring very large delta of 137.69 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-22.48.29:618][868]LogUObjectHash: Compacting FUObjectHashTables data took   1.79ms
+[2025.12.07-22.48.33:744][ 93]LogUObjectHash: Compacting FUObjectHashTables data took   1.53ms
+[2025.12.07-22.48.34:732][ 93]LogSlate: Window 'Save Content' being destroyed
+[2025.12.07-22.48.34:757][ 93]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-22.48.34:837][ 93]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Exercise04/04-01/BP_HUD_Timer] ([2] browsable assets)...
+[2025.12.07-22.48.34:837][ 93]OBJ SavePackage: Finished generating thumbnails for package [/Game/Exercise04/04-01/BP_HUD_Timer]
+[2025.12.07-22.48.34:857][ 93]LogSavePackage: Moving output files for package: /Game/Exercise04/04-01/BP_HUD_Timer
+[2025.12.07-22.48.34:858][ 93]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/BP_HUD_Timer29528C2B47DCB237A601E7B167E93764.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise04/04-01/BP_HUD_Timer.uasset'
+[2025.12.07-22.48.34:879][ 93]LogFileHelpers: InternalPromptForCheckoutAndSave took 123.560 ms (total: 4.49 sec)
+[2025.12.07-22.48.34:960][ 93]LogContentValidation: Display: Starting to validate 1 assets
+[2025.12.07-22.48.34:960][ 93]LogContentValidation: Enabled validators:
+[2025.12.07-22.48.34:960][ 93]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-22.48.34:960][ 93]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-22.48.34:960][ 93]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-22.48.34:961][ 93]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-22.48.34:961][ 93]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-22.48.34:961][ 93]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-22.48.34:961][ 93]AssetCheck: /Game/Exercise04/04-01/BP_HUD_Timer Validating asset
+[2025.12.07-22.48.41:456][467]LogWorld: UWorld::CleanupWorld for World_10, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-22.48.41:457][467]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-22.48.41:577][467]LogUObjectHash: Compacting FUObjectHashTables data took   1.73ms
+[2025.12.07-22.48.48:719][595]LogSlate: Window 'Pick Parent Class' being destroyed
+[2025.12.07-22.48.48:761][595]LogContentBrowser: Deferred new asset file creation: NewBlueprint
+[2025.12.07-22.48.48:785][595]LogContentBrowser: Creating deferred item: NewBlueprint
+[2025.12.07-22.48.48:804][596]LogContentBrowser: Renaming the item being created (Deferred Item: NewBlueprint).
+[2025.12.07-22.48.51:303][605]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11033.686523
+[2025.12.07-22.48.52:250][607]LogContentBrowser: Attempting asset rename: NewBlueprint -> NewBlueprint
+[2025.12.07-22.48.52:271][607]LogContentBrowser: End creating deferred item NewBlueprint
+[2025.12.07-22.48.52:326][607]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.07-22.48.52:326][607]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11034.351562, Update Interval: 309.801941
+[2025.12.07-22.49.00:807][748]LogContentBrowser: Attempting asset rename: NewBlueprint -> BP_GameMode_HUD
+[2025.12.07-22.49.01:073][748]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-22.49.01:074][748]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Exercise04/04-01/BP_GameMode_HUD] ([2] browsable assets)...
+[2025.12.07-22.49.01:074][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Exercise04/04-01/BP_GameMode_HUD]
+[2025.12.07-22.49.01:082][748]LogSavePackage: Moving output files for package: /Game/Exercise04/04-01/BP_GameMode_HUD
+[2025.12.07-22.49.01:082][748]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/BP_GameMode_HUD02ED99054FB4392F88B85C8302300056.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise04/04-01/BP_GameMode_HUD.uasset'
+[2025.12.07-22.49.01:095][748]LogFileHelpers: InternalPromptForCheckoutAndSave took 22.955 ms (total: 4.52 sec)
+[2025.12.07-22.49.01:156][748]LogUObjectHash: Compacting FUObjectHashTables data took   1.67ms
+[2025.12.07-22.49.01:215][748]LogUObjectHash: Compacting FUObjectHashTables data took   0.92ms
+[2025.12.07-22.49.01:252][748]LogUObjectHash: Compacting FUObjectHashTables data took   0.75ms
+[2025.12.07-22.49.01:349][748]LogContentValidation: Display: Starting to validate 1 assets
+[2025.12.07-22.49.01:349][748]LogContentValidation: Enabled validators:
+[2025.12.07-22.49.01:349][748]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-22.49.01:349][748]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-22.49.01:349][748]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-22.49.01:349][748]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-22.49.01:349][748]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-22.49.01:349][748]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-22.49.01:349][748]AssetCheck: /Game/Exercise04/04-01/BP_GameMode_HUD Validating asset
+[2025.12.07-22.49.01:427][748]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/SourceControl/UncontrolledChangelists.json
+[2025.12.07-22.49.11:056][813]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Exercise04/04-01/BP_GameMode_HUD.BP_GameMode_HUD
+[2025.12.07-22.49.11:057][813]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_12
+[2025.12.07-22.50.13:072][ 68]LogUObjectHash: Compacting FUObjectHashTables data took   7.47ms
+[2025.12.07-22.50.16:397][253]LogUObjectHash: Compacting FUObjectHashTables data took   2.58ms
+[2025.12.07-22.50.17:474][253]LogSlate: Window 'Save Content' being destroyed
+[2025.12.07-22.50.17:535][253]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-22.50.17:646][253]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Exercise04/04-01/BP_GameMode_HUD] ([2] browsable assets)...
+[2025.12.07-22.50.17:646][253]OBJ SavePackage: Finished generating thumbnails for package [/Game/Exercise04/04-01/BP_GameMode_HUD]
+[2025.12.07-22.50.17:654][253]LogSavePackage: Moving output files for package: /Game/Exercise04/04-01/BP_GameMode_HUD
+[2025.12.07-22.50.17:655][253]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/BP_GameMode_HUDF02192B84AAD82E313265BB2ED82A822.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise04/04-01/BP_GameMode_HUD.uasset'
+[2025.12.07-22.50.17:676][253]LogFileHelpers: InternalPromptForCheckoutAndSave took 140.830 ms (total: 4.66 sec)
+[2025.12.07-22.50.17:780][253]LogContentValidation: Display: Starting to validate 1 assets
+[2025.12.07-22.50.17:780][253]LogContentValidation: Enabled validators:
+[2025.12.07-22.50.17:780][253]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-22.50.17:780][253]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-22.50.17:780][253]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-22.50.17:780][253]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-22.50.17:780][253]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-22.50.17:780][253]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-22.50.17:780][253]AssetCheck: /Game/Exercise04/04-01/BP_GameMode_HUD Validating asset
+[2025.12.07-22.51.29:684][273]LogDerivedDataCache: C:/Users/djcyr/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.004 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2025.12.07-22.54.40:224][429]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11382.636719
+[2025.12.07-22.54.41:222][431]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.07-22.54.41:222][431]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11383.299805, Update Interval: 339.680176
+[2025.12.07-22.55.06:127][576]LogAutomationController: Ignoring very large delta of 4.94 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-22.55.34:930][357]LogSlate: Window 'Editor Preferences' being destroyed
+[2025.12.07-22.55.35:026][357]LogSlate: Window 'Editor Preferences' being destroyed
+[2025.12.07-22.58.04:124][771]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.12.07-22.58.04:131][771]LogContentBundle: [Exercise04LVL(Editor)] Generating Streaming for 0 Content Bundles.
+[2025.12.07-22.58.04:132][771]LogWorldPartition: Display: GenerateStreaming for 'Exercise04LVL' started...
+[2025.12.07-22.58.04:135][771]LogWorldPartition: Display: GenerateStreaming for 'Exercise04LVL' took 2.915 ms (total: 13.056 ms)
+[2025.12.07-22.58.04:135][771]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.12.07-22.58.04:136][771]LogPlayLevel: Display: Creating online subsystem for client :Context_17
+[2025.12.07-22.58.04:141][771]LogOnline: OSS: Created online subsystem instance for: :Context_17
+[2025.12.07-22.58.04:172][772]LogPlayLevel: Creating play world package: /Game/Exercise04/UEDPIE_0_Exercise04LVL
+[2025.12.07-22.58.04:189][772]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2025.12.07-22.58.04:192][772]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.793 ms (total: 8.361 ms)
+[2025.12.07-22.58.04:192][772]LogPlayLevel: PIE: StaticDuplicateObject took: (0.020905s)
+[2025.12.07-22.58.04:192][772]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Exercise04/Exercise04LVL.Exercise04LVL to /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL (0.021050s)
+[2025.12.07-22.58.04:263][772]LogUObjectHash: Compacting FUObjectHashTables data took   3.99ms
+[2025.12.07-22.58.04:269][772]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise04LVL
+[2025.12.07-22.58.04:278][772]LogWorldPartition: ULevel::OnLevelLoaded(Exercise04LVL)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.12.07-22.58.04:278][772]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.07-22.58.04:279][772]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.07-22.58.04:279][772]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.12.07-22.58.04:284][772]LogWorldPartition: Display: WorldPartition initialize took 8.327 ms (total: 647.894 ms)
+[2025.12.07-22.58.04:284][772]LogPlayLevel: PIE: World Init took: (0.015529s)
+[2025.12.07-22.58.04:286][772]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2025.12.07-22.58.04:287][772]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.12.07-22.58.04:287][772]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.12.07-22.58.04:287][772]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.12.07-22.58.04:287][772]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.12.07-22.58.04:287][772]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.12.07-22.58.04:287][772]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.12.07-22.58.04:287][772]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.12.07-22.58.04:287][772]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.12.07-22.58.04:287][772]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.12.07-22.58.04:287][772]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.12.07-22.58.04:287][772]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.12.07-22.58.04:292][772]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.12.07-22.58.04:334][772]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2025.12.07-22.58.04:335][772]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.12.07-22.58.04:335][772]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.12.07-22.58.04:336][772]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.12.07-22.58.04:337][772]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=5
+[2025.12.07-22.58.04:337][772]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=5
+[2025.12.07-22.58.04:344][772]LogInit: FAudioDevice initialized with ID 5.
+[2025.12.07-22.58.04:344][772]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=5
+[2025.12.07-22.58.04:344][772]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=5
+[2025.12.07-22.58.04:344][772]LogAudio: Display: Audio Device (ID: 5) registered with world 'Exercise04LVL'.
+[2025.12.07-22.58.04:344][772]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 5
+[2025.12.07-22.58.04:365][772]LogLoad: Game class is 'BP_GameMode_HUD_C'
+[2025.12.07-22.58.04:390][772]LogWorld: Bringing World /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL up for play (max tick rate 60) at 2025.12.07-17.58.04
+[2025.12.07-22.58.04:393][772]LogWorld: Bringing up level for play took: 0.027328
+[2025.12.07-22.58.04:408][772]LogScript: Warning: Script Msg: BP_HUD_Timer_C_0 Count SetTimer passed a negative or zero time. The associated timer may fail to be created/fire! If using InitialStartDelayVariance, be sure it is smaller than (Time + InitialStartDelay).
+[2025.12.07-22.58.04:408][772]LogScript: Warning: Script Msg called by: BP_HUD_Timer_C /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL:PersistentLevel.BP_HUD_Timer_C_0
+[2025.12.07-22.58.04:411][772]PIE: Server logged in
+[2025.12.07-22.58.04:413][772]PIE: Play in editor total start time 0.282 seconds.
+[2025.12.07-22.58.04:722][773]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.07-22.58.17:327][ 95]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.07-22.58.17:328][ 95]LogWorld: BeginTearingDown for /Game/Exercise04/UEDPIE_0_Exercise04LVL
+[2025.12.07-22.58.17:328][ 95]LogWorld: UWorld::CleanupWorld for Exercise04LVL, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-22.58.17:329][ 95]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-22.58.17:329][ 95]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL
+[2025.12.07-22.58.17:361][ 95]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.12.07-22.58.17:378][ 95]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-22.58.17:435][ 95]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.12.07-22.58.17:435][ 95]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 5
+[2025.12.07-22.58.17:436][ 95]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5, StreamState=4
+[2025.12.07-22.58.17:458][ 95]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=5, StreamState=2
+[2025.12.07-22.58.17:476][ 95]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.07-22.58.17:483][ 95]LogUObjectHash: Compacting FUObjectHashTables data took   2.01ms
+[2025.12.07-22.58.17:688][ 96]LogPlayLevel: Display: Destroying online subsystem :Context_17
+[2025.12.07-22.59.37:277][382]LogSlate: Window 'Color Picker' being destroyed
+[2025.12.07-22.59.37:338][382]LogAutomationController: Ignoring very large delta of 5.91 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-23.00.27:929][794]LogUObjectHash: Compacting FUObjectHashTables data took   1.74ms
+[2025.12.07-23.00.32:191][972]LogUObjectHash: Compacting FUObjectHashTables data took   5.44ms
+[2025.12.07-23.00.38:054][972]LogSlate: Window 'Save Content' being destroyed
+[2025.12.07-23.00.38:208][972]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-23.00.38:358][972]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2025.12.07-23.00.38:375][972]LogSavePackage: Moving output files for package: /Game/Exercise04/Exercise04LVL
+[2025.12.07-23.00.38:375][972]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise04LVLEE3BF1D244BD456CC66108B9297D2F1C.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise04/Exercise04LVL.umap'
+[2025.12.07-23.00.38:382][972]LogFileHelpers: All files are already saved.
+[2025.12.07-23.00.38:383][972]LogFileHelpers: Saving map 'Exercise04LVL' took 0.087
+[2025.12.07-23.00.38:383][972]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Exercise04/04-01/BP_HUD_Timer] ([2] browsable assets)...
+[2025.12.07-23.00.38:384][972]OBJ SavePackage: Finished generating thumbnails for package [/Game/Exercise04/04-01/BP_HUD_Timer]
+[2025.12.07-23.00.38:392][972]LogSavePackage: Moving output files for package: /Game/Exercise04/04-01/BP_HUD_Timer
+[2025.12.07-23.00.38:393][972]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/BP_HUD_TimerDC4E19F848436B55111986BDE2F54FF2.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise04/04-01/BP_HUD_Timer.uasset'
+[2025.12.07-23.00.38:414][972]LogFileHelpers: InternalPromptForCheckoutAndSave took 205.929 ms (total: 4.86 sec)
+[2025.12.07-23.00.38:492][972]LogContentValidation: Display: Starting to validate 2 assets
+[2025.12.07-23.00.38:492][972]LogContentValidation: Enabled validators:
+[2025.12.07-23.00.38:492][972]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-23.00.38:492][972]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-23.00.38:492][972]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-23.00.38:492][972]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-23.00.38:492][972]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-23.00.38:492][972]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-23.00.38:492][972]AssetCheck: /Game/Exercise04/Exercise04LVL Validating asset
+[2025.12.07-23.00.38:492][972]AssetCheck: /Game/Exercise04/04-01/BP_HUD_Timer Validating asset
+[2025.12.07-23.00.38:515][972]LogAutomationController: Ignoring very large delta of 6.40 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-23.00.39:587][991]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.12.07-23.00.39:593][991]LogContentBundle: [Exercise04LVL(Editor)] Generating Streaming for 0 Content Bundles.
+[2025.12.07-23.00.39:593][991]LogWorldPartition: Display: GenerateStreaming for 'Exercise04LVL' started...
+[2025.12.07-23.00.39:595][991]LogWorldPartition: Display: GenerateStreaming for 'Exercise04LVL' took 2.405 ms (total: 15.461 ms)
+[2025.12.07-23.00.39:595][991]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.12.07-23.00.39:595][991]LogPlayLevel: Display: Creating online subsystem for client :Context_18
+[2025.12.07-23.00.39:601][991]LogOnline: OSS: Created online subsystem instance for: :Context_18
+[2025.12.07-23.00.39:652][992]LogPlayLevel: Creating play world package: /Game/Exercise04/UEDPIE_0_Exercise04LVL
+[2025.12.07-23.00.39:671][992]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2025.12.07-23.00.39:674][992]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 3.136 ms (total: 11.498 ms)
+[2025.12.07-23.00.39:674][992]LogPlayLevel: PIE: StaticDuplicateObject took: (0.024478s)
+[2025.12.07-23.00.39:674][992]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Exercise04/Exercise04LVL.Exercise04LVL to /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL (0.024569s)
+[2025.12.07-23.00.39:743][992]LogUObjectHash: Compacting FUObjectHashTables data took   2.14ms
+[2025.12.07-23.00.39:746][992]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise04LVL
+[2025.12.07-23.00.39:748][992]LogWorldPartition: ULevel::OnLevelLoaded(Exercise04LVL)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.12.07-23.00.39:749][992]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.07-23.00.39:749][992]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.07-23.00.39:749][992]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.12.07-23.00.39:757][992]LogWorldPartition: Display: WorldPartition initialize took 4.858 ms (total: 652.753 ms)
+[2025.12.07-23.00.39:757][992]LogPlayLevel: PIE: World Init took: (0.009432s)
+[2025.12.07-23.00.39:757][992]LogAudio: Display: Creating Audio Device:                 Id: 6, Scope: Unique, Realtime: True
+[2025.12.07-23.00.39:757][992]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.12.07-23.00.39:757][992]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.12.07-23.00.39:757][992]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.12.07-23.00.39:757][992]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.12.07-23.00.39:758][992]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.12.07-23.00.39:758][992]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.12.07-23.00.39:758][992]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.12.07-23.00.39:758][992]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.12.07-23.00.39:758][992]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.12.07-23.00.39:758][992]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.12.07-23.00.39:758][992]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.12.07-23.00.39:766][992]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.12.07-23.00.39:821][992]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2025.12.07-23.00.39:822][992]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.12.07-23.00.39:822][992]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.12.07-23.00.39:822][992]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.12.07-23.00.39:823][992]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=6
+[2025.12.07-23.00.39:823][992]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=6
+[2025.12.07-23.00.39:826][992]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=6
+[2025.12.07-23.00.39:826][992]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=6
+[2025.12.07-23.00.39:826][992]LogInit: FAudioDevice initialized with ID 6.
+[2025.12.07-23.00.39:826][992]LogAudio: Display: Audio Device (ID: 6) registered with world 'Exercise04LVL'.
+[2025.12.07-23.00.39:826][992]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 6
+[2025.12.07-23.00.39:833][992]LogLoad: Game class is 'BP_GameMode_HUD_C'
+[2025.12.07-23.00.39:852][992]LogWorld: Bringing World /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL up for play (max tick rate 60) at 2025.12.07-18.00.39
+[2025.12.07-23.00.39:855][992]LogWorld: Bringing up level for play took: 0.020998
+[2025.12.07-23.00.39:872][992]PIE: Server logged in
+[2025.12.07-23.00.39:878][992]PIE: Play in editor total start time 0.285 seconds.
+[2025.12.07-23.00.40:213][993]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.07-23.00.52:187][333]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.07-23.00.52:188][333]LogWorld: BeginTearingDown for /Game/Exercise04/UEDPIE_0_Exercise04LVL
+[2025.12.07-23.00.52:188][333]LogWorld: UWorld::CleanupWorld for Exercise04LVL, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-23.00.52:189][333]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.00.52:189][333]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL
+[2025.12.07-23.00.52:211][333]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.12.07-23.00.52:225][333]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.00.52:262][333]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.07-23.00.52:262][333]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 6
+[2025.12.07-23.00.52:262][333]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6, StreamState=4
+[2025.12.07-23.00.52:266][333]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=6, StreamState=2
+[2025.12.07-23.00.52:278][333]LogUObjectHash: Compacting FUObjectHashTables data took   1.73ms
+[2025.12.07-23.00.52:375][334]LogPlayLevel: Display: Destroying online subsystem :Context_18
+[2025.12.07-23.01.04:119][777]LogUObjectHash: Compacting FUObjectHashTables data took   1.54ms
+[2025.12.07-23.01.06:516][856]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.12.07-23.01.06:532][856]LogContentBundle: [Exercise04LVL(Editor)] Generating Streaming for 0 Content Bundles.
+[2025.12.07-23.01.06:532][856]LogWorldPartition: Display: GenerateStreaming for 'Exercise04LVL' started...
+[2025.12.07-23.01.06:532][856]LogWorldPartition: Display: GenerateStreaming for 'Exercise04LVL' took 2.456 ms (total: 17.918 ms)
+[2025.12.07-23.01.06:532][856]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.12.07-23.01.06:532][856]LogPlayLevel: Display: Creating online subsystem for client :Context_19
+[2025.12.07-23.01.06:540][856]LogOnline: OSS: Created online subsystem instance for: :Context_19
+[2025.12.07-23.01.06:576][857]LogPlayLevel: Creating play world package: /Game/Exercise04/UEDPIE_0_Exercise04LVL
+[2025.12.07-23.01.06:593][857]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2025.12.07-23.01.06:597][857]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 3.298 ms (total: 14.796 ms)
+[2025.12.07-23.01.06:598][857]LogPlayLevel: PIE: StaticDuplicateObject took: (0.023127s)
+[2025.12.07-23.01.06:598][857]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Exercise04/Exercise04LVL.Exercise04LVL to /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL (0.023314s)
+[2025.12.07-23.01.06:649][857]LogUObjectHash: Compacting FUObjectHashTables data took   3.12ms
+[2025.12.07-23.01.06:653][857]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise04LVL
+[2025.12.07-23.01.06:657][857]LogWorldPartition: ULevel::OnLevelLoaded(Exercise04LVL)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.12.07-23.01.06:658][857]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.07-23.01.06:658][857]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.07-23.01.06:658][857]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.12.07-23.01.06:662][857]LogWorldPartition: Display: WorldPartition initialize took 4.350 ms (total: 657.103 ms)
+[2025.12.07-23.01.06:662][857]LogPlayLevel: PIE: World Init took: (0.008740s)
+[2025.12.07-23.01.06:663][857]LogAudio: Display: Creating Audio Device:                 Id: 7, Scope: Unique, Realtime: True
+[2025.12.07-23.01.06:663][857]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.12.07-23.01.06:663][857]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.12.07-23.01.06:663][857]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.12.07-23.01.06:663][857]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.12.07-23.01.06:663][857]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.12.07-23.01.06:663][857]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.12.07-23.01.06:663][857]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.12.07-23.01.06:663][857]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.12.07-23.01.06:663][857]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.12.07-23.01.06:663][857]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.12.07-23.01.06:665][857]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.12.07-23.01.06:669][857]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.12.07-23.01.06:719][857]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2025.12.07-23.01.06:721][857]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.12.07-23.01.06:721][857]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.12.07-23.01.06:721][857]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.12.07-23.01.06:722][857]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=7
+[2025.12.07-23.01.06:722][857]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=7
+[2025.12.07-23.01.06:729][857]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=7
+[2025.12.07-23.01.06:729][857]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=7
+[2025.12.07-23.01.06:730][857]LogInit: FAudioDevice initialized with ID 7.
+[2025.12.07-23.01.06:730][857]LogAudio: Display: Audio Device (ID: 7) registered with world 'Exercise04LVL'.
+[2025.12.07-23.01.06:730][857]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 7
+[2025.12.07-23.01.06:739][857]LogLoad: Game class is 'BP_GameMode_HUD_C'
+[2025.12.07-23.01.06:763][857]LogWorld: Bringing World /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL up for play (max tick rate 60) at 2025.12.07-18.01.06
+[2025.12.07-23.01.06:767][857]LogWorld: Bringing up level for play took: 0.026888
+[2025.12.07-23.01.06:778][857]PIE: Server logged in
+[2025.12.07-23.01.06:782][857]PIE: Play in editor total start time 0.254 seconds.
+[2025.12.07-23.01.07:098][858]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.07-23.01.11:298][966]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.07-23.01.11:298][966]LogWorld: BeginTearingDown for /Game/Exercise04/UEDPIE_0_Exercise04LVL
+[2025.12.07-23.01.11:298][966]LogWorld: UWorld::CleanupWorld for Exercise04LVL, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-23.01.11:303][966]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.01.11:303][966]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Exercise04/UEDPIE_0_Exercise04LVL.Exercise04LVL
+[2025.12.07-23.01.11:330][966]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.12.07-23.01.11:339][966]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.01.11:398][966]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.07-23.01.11:399][966]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 7
+[2025.12.07-23.01.11:399][966]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7, StreamState=4
+[2025.12.07-23.01.11:406][966]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=7, StreamState=2
+[2025.12.07-23.01.11:426][966]LogUObjectHash: Compacting FUObjectHashTables data took   2.15ms
+[2025.12.07-23.01.11:610][967]LogPlayLevel: Display: Destroying online subsystem :Context_19
+[2025.12.07-23.01.11:856][967]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11774.256836
+[2025.12.07-23.01.12:206][971]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.07-23.01.12:206][971]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11774.505859, Update Interval: 305.846741
+[2025.12.07-23.01.14:311][ 26]LogUObjectHash: Compacting FUObjectHashTables data took   1.20ms
+[2025.12.07-23.01.15:496][ 26]LogSlate: Window 'Save Content' being destroyed
+[2025.12.07-23.01.15:605][ 26]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-23.01.15:716][ 26]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Exercise04/04-01/BP_HUD_Timer] ([2] browsable assets)...
+[2025.12.07-23.01.15:717][ 26]OBJ SavePackage: Finished generating thumbnails for package [/Game/Exercise04/04-01/BP_HUD_Timer]
+[2025.12.07-23.01.15:732][ 26]LogSavePackage: Moving output files for package: /Game/Exercise04/04-01/BP_HUD_Timer
+[2025.12.07-23.01.15:734][ 26]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/BP_HUD_TimerCD7FDD614043711293188DB7C402617C.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise04/04-01/BP_HUD_Timer.uasset'
+[2025.12.07-23.01.15:755][ 26]LogFileHelpers: InternalPromptForCheckoutAndSave took 150.437 ms (total: 5.01 sec)
+[2025.12.07-23.01.15:859][ 26]LogContentValidation: Display: Starting to validate 1 assets
+[2025.12.07-23.01.15:859][ 26]LogContentValidation: Enabled validators:
+[2025.12.07-23.01.15:859][ 26]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-23.01.15:860][ 26]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-23.01.15:860][ 26]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-23.01.15:860][ 26]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-23.01.15:860][ 26]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-23.01.15:860][ 26]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-23.01.15:860][ 26]AssetCheck: /Game/Exercise04/04-01/BP_HUD_Timer Validating asset
