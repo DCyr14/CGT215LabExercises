@@ -3268,3 +3268,805 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2025.12.07-23.01.15:860][ 26]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
 [2025.12.07-23.01.15:860][ 26]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
 [2025.12.07-23.01.15:860][ 26]AssetCheck: /Game/Exercise04/04-01/BP_HUD_Timer Validating asset
+[2025.12.07-23.06.01:997][410]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2025.12.07-23.06.02:015][410]LogContentBrowser: Creating deferred item: NewFolder
+[2025.12.07-23.06.02:040][411]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2025.12.07-23.06.06:456][537]LogContentBrowser: Attempting asset rename: NewFolder -> Exercise06
+[2025.12.07-23.06.06:464][537]LogContentBrowser: End creating deferred item NewFolder
+[2025.12.07-23.06.10:283][622]LogUObjectHash: Compacting FUObjectHashTables data took   1.22ms
+[2025.12.07-23.06.10:291][622]LogStreaming: Display: FlushAsyncLoading(1622): 1 QueuedPackages, 0 AsyncPackages
+[2025.12.07-23.06.10:313][622]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2025.12.07-23.06.10:323][622]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2025.12.07-23.06.10:323][622]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.07-23.06.10:324][622]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = Inactive, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.07-23.06.10:573][622]LogWorldPartition: Display: WorldPartition initialize took 250.700 ms (total: 907.804 ms)
+[2025.12.07-23.06.10:583][622]LogAssetEditorSubsystem: Opening Asset editor for World /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson
+[2025.12.07-23.06.10:585][622]Cmd: MAP LOAD FILE="../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/ThirdPerson/Lvl_ThirdPerson.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2025.12.07-23.06.10:671][622]LogWorld: UWorld::CleanupWorld for Exercise04LVL, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-23.06.10:673][622]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.06.10:673][622]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Exercise04/Exercise04LVL.Exercise04LVL
+[2025.12.07-23.06.10:731][622]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.12.07-23.06.10:766][622]LogUObjectHash: Compacting FUObjectHashTables data took   2.11ms
+[2025.12.07-23.06.10:779][622]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-23.06.10:779][622]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.06.10:779][622]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson
+[2025.12.07-23.06.10:833][622]LogUObjectHash: Compacting FUObjectHashTables data took   1.60ms
+[2025.12.07-23.06.10:886][622]LogUObjectHash: Compacting FUObjectHashTables data took   1.72ms
+[2025.12.07-23.06.10:893][622]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lvl_ThirdPerson'.
+[2025.12.07-23.06.10:893][622]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2025.12.07-23.06.10:898][622]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2025.12.07-23.06.10:898][622]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.07-23.06.10:898][622]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = Editor, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.07-23.06.10:946][622]LogWorldPartition: Display: WorldPartition initialize took 47.698 ms (total: 955.502 ms)
+[2025.12.07-23.06.11:068][622]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.12.07-23.06.11:112][622]LogUObjectHash: Compacting FUObjectHashTables data took   1.52ms
+[2025.12.07-23.06.11:125][622]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.12.07-23.06.11:129][622]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 2.37ms to complete.
+[2025.12.07-23.06.11:779][624]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.07-23.06.28:223][ 75]LogUObjectHash: Compacting FUObjectHashTables data took   0.92ms
+[2025.12.07-23.06.31:223][ 75]LogSlate: Window 'Save Content' being destroyed
+[2025.12.07-23.06.31:380][ 75]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-23.06.31:551][ 75]LogUObjectHash: Compacting FUObjectHashTables data took   0.80ms
+[2025.12.07-23.06.31:562][ 75]LogSavePackage: Moving output files for package: /Game/ThirdPerson/Lvl_ThirdPerson
+[2025.12.07-23.06.31:564][ 75]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Lvl_ThirdPerson0AD5DBC540200FF65D3F4B9EC14D287D.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/ThirdPerson/Lvl_ThirdPerson.umap'
+[2025.12.07-23.06.31:575][ 75]LogFileHelpers: All files are already saved.
+[2025.12.07-23.06.31:578][ 75]LogFileHelpers: Saving map 'Lvl_ThirdPerson' took 0.099
+[2025.12.07-23.06.31:602][ 75]LogFileHelpers: InternalPromptForCheckoutAndSave took 222.809 ms (total: 5.24 sec)
+[2025.12.07-23.06.31:686][ 75]LogContentValidation: Display: Starting to validate 1 assets
+[2025.12.07-23.06.31:686][ 75]LogContentValidation: Enabled validators:
+[2025.12.07-23.06.31:686][ 75]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-23.06.31:686][ 75]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-23.06.31:686][ 75]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-23.06.31:686][ 75]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-23.06.31:686][ 75]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-23.06.31:686][ 75]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-23.06.31:687][ 75]AssetCheck: /Game/ThirdPerson/Lvl_ThirdPerson Validating asset
+[2025.12.07-23.06.31:728][ 75]LogAutomationController: Ignoring very large delta of 3.59 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-23.06.31:735][ 75]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/SourceControl/UncontrolledChangelists.json
+[2025.12.07-23.06.50:827][214]LogSlate: Window 'Save Level As' being destroyed
+[2025.12.07-23.06.51:014][214]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise06LVL
+[2025.12.07-23.06.51:015][214]LogWorldPartition: ULevel::OnLevelLoaded(Exercise06LVL)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2025.12.07-23.06.51:015][214]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.07-23.06.51:015][214]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Exercise06/Exercise06LVL.Exercise06LVL, World Type = Inactive, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.07-23.06.51:015][214]LogWorldPartition: Display: WorldPartition initialize took 569 us (total: 956.071 ms)
+[2025.12.07-23.06.51:085][214]LogUObjectHash: Compacting FUObjectHashTables data took   1.55ms
+[2025.12.07-23.06.51:091][214]LogSavePackage: Moving output files for package: /Game/Exercise06/Exercise06LVL
+[2025.12.07-23.06.51:091][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise06LVLD8BD115341638AA1A3D26792DA691E8C.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/Exercise06LVL.umap'
+[2025.12.07-23.06.51:095][214]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-23.06.51:099][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/F/1N/8H8ZDAGJU962VJ6EU5WP7A
+[2025.12.07-23.06.51:099][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/8H8ZDAGJU962VJ6EU5WP7ABBE654E445121888FBDCDEBBDC375BFC.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/F/1N/8H8ZDAGJU962VJ6EU5WP7A.uasset'
+[2025.12.07-23.06.51:104][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/DQ/QG7TUA2VT6BXVG120Q9G95
+[2025.12.07-23.06.51:105][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/QG7TUA2VT6BXVG120Q9G952C0E8A5240C0830379634FA28056BF51.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/DQ/QG7TUA2VT6BXVG120Q9G95.uasset'
+[2025.12.07-23.06.51:110][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/7/WM/OBY0TWST7E9NIH4TWP9KUT
+[2025.12.07-23.06.51:110][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/OBY0TWST7E9NIH4TWP9KUT80DF7E00417D67D0C60DA1889FB8704F.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/7/WM/OBY0TWST7E9NIH4TWP9KUT.uasset'
+[2025.12.07-23.06.51:117][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/XP/OX3OI529QA363VFU7M2MAH
+[2025.12.07-23.06.51:117][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/OX3OI529QA363VFU7M2MAH9B806F5344D38F2670DDA18673C6416A.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/XP/OX3OI529QA363VFU7M2MAH.uasset'
+[2025.12.07-23.06.51:127][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/3/3M/6LGQU18GHRF2JI101LOOON
+[2025.12.07-23.06.51:127][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/6LGQU18GHRF2JI101LOOON68AC3708489AB975B44F69ACF63C4F44.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/3/3M/6LGQU18GHRF2JI101LOOON.uasset'
+[2025.12.07-23.06.51:138][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/C/6J/SLXXCZ1UWN7QLQQ3L5CPN6
+[2025.12.07-23.06.51:138][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/SLXXCZ1UWN7QLQQ3L5CPN65F19A0364A634C49D6656198357D5CE9.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/C/6J/SLXXCZ1UWN7QLQQ3L5CPN6.uasset'
+[2025.12.07-23.06.51:151][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/5/KP/KXV3AQ9KR3V3ZQ03LY9G0F
+[2025.12.07-23.06.51:151][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/KXV3AQ9KR3V3ZQ03LY9G0F52A5BA844907645ED9004D9846128957.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/5/KP/KXV3AQ9KR3V3ZQ03LY9G0F.uasset'
+[2025.12.07-23.06.51:158][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/D/FQ/12O050R6VGHSJGLXC3WR3K
+[2025.12.07-23.06.51:158][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/12O050R6VGHSJGLXC3WR3K33D73F684A90114298A319A7225FA141.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/D/FQ/12O050R6VGHSJGLXC3WR3K.uasset'
+[2025.12.07-23.06.51:166][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/A/F7/0OE2ZGZJJ2LZ0WGYJR6NGA
+[2025.12.07-23.06.51:166][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/0OE2ZGZJJ2LZ0WGYJR6NGAE608B4F44280C44C9EB876B2D2A6FEB1.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/A/F7/0OE2ZGZJJ2LZ0WGYJR6NGA.uasset'
+[2025.12.07-23.06.51:173][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/9/IM/8KFMPEAHK8G5D6F931YXXX
+[2025.12.07-23.06.51:173][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/8KFMPEAHK8G5D6F931YXXX29DB2B214A52B59F09C28093A0EF327A.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/9/IM/8KFMPEAHK8G5D6F931YXXX.uasset'
+[2025.12.07-23.06.51:180][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/4/BG/I8O5752Y6IKSUKP384E4CL
+[2025.12.07-23.06.51:180][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/I8O5752Y6IKSUKP384E4CLCAA256C14CBD31AAA40695A3E791E9F3.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/4/BG/I8O5752Y6IKSUKP384E4CL.uasset'
+[2025.12.07-23.06.51:186][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/E/9N/CST1CXWHCYZ7NSV1Q7RPN8
+[2025.12.07-23.06.51:186][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/CST1CXWHCYZ7NSV1Q7RPN85C7B62E64D4726E9E1A4ED8E48A992CC.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/E/9N/CST1CXWHCYZ7NSV1Q7RPN8.uasset'
+[2025.12.07-23.06.51:194][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/9/U9/9PUXQ7IUZ8BXPECUJ2CUFL
+[2025.12.07-23.06.51:194][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/9PUXQ7IUZ8BXPECUJ2CUFL1259ADD0461A314AD0BE5AA00671A091.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/9/U9/9PUXQ7IUZ8BXPECUJ2CUFL.uasset'
+[2025.12.07-23.06.51:199][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/2/JZ/794TPBQETXWKLVW8CEE7H5
+[2025.12.07-23.06.51:199][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/794TPBQETXWKLVW8CEE7H5E94F34BE462D232AE840F8BB940A8048.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/2/JZ/794TPBQETXWKLVW8CEE7H5.uasset'
+[2025.12.07-23.06.51:205][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/0/BK/7PHF90BC00WHNZX733OOSH
+[2025.12.07-23.06.51:205][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/7PHF90BC00WHNZX733OOSHDF01A0CE42D860A5C4D05A9723B2D3CF.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/0/BK/7PHF90BC00WHNZX733OOSH.uasset'
+[2025.12.07-23.06.51:211][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/9/45/NOQ683WQGPO806MA60COJY
+[2025.12.07-23.06.51:211][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/NOQ683WQGPO806MA60COJY8089878C47F77E3E44178EB0CC40D111.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/9/45/NOQ683WQGPO806MA60COJY.uasset'
+[2025.12.07-23.06.51:219][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/AH/PK07CHTCC05ZKUCLMELA5N
+[2025.12.07-23.06.51:219][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/PK07CHTCC05ZKUCLMELA5ND686A7174F556AF83610898848E9EB1A.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/AH/PK07CHTCC05ZKUCLMELA5N.uasset'
+[2025.12.07-23.06.51:225][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/2/XO/2A7XTL3VB9YFSYZD2Q0JEV
+[2025.12.07-23.06.51:225][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/2A7XTL3VB9YFSYZD2Q0JEV577440EA4E0BD40418FFBABD9BE768E2.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/2/XO/2A7XTL3VB9YFSYZD2Q0JEV.uasset'
+[2025.12.07-23.06.51:231][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/7/C1/5XDRCGLZCOM13RCY3QSUV5
+[2025.12.07-23.06.51:231][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/5XDRCGLZCOM13RCY3QSUV59A4DC1F349A7EED8F02A8BB4E053F867.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/7/C1/5XDRCGLZCOM13RCY3QSUV5.uasset'
+[2025.12.07-23.06.51:237][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/3/63/VVCZ4ICF0RBHHI640LLQOO
+[2025.12.07-23.06.51:237][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/VVCZ4ICF0RBHHI640LLQOO34997E7C4A754B0AC2479993D5FBC2AA.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/3/63/VVCZ4ICF0RBHHI640LLQOO.uasset'
+[2025.12.07-23.06.51:243][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/C/FI/UJSYNUC4RZZ3Y9GO8Y2LUI
+[2025.12.07-23.06.51:243][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/UJSYNUC4RZZ3Y9GO8Y2LUI3202AD17414F9ACC4ABBC9993338DBC3.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/C/FI/UJSYNUC4RZZ3Y9GO8Y2LUI.uasset'
+[2025.12.07-23.06.51:250][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/D/HS/3VZ9KPVLUF7TR90UPFCDFH
+[2025.12.07-23.06.51:250][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/3VZ9KPVLUF7TR90UPFCDFH7CB09EEF49DFCF8D9CB4459FEBBFAC33.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/D/HS/3VZ9KPVLUF7TR90UPFCDFH.uasset'
+[2025.12.07-23.06.51:255][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/T9/V3A6XNS04FZJIWABK5KTDS
+[2025.12.07-23.06.51:255][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/V3A6XNS04FZJIWABK5KTDS823EEE024FD4AAB1B779C280DD3BA9B1.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/T9/V3A6XNS04FZJIWABK5KTDS.uasset'
+[2025.12.07-23.06.51:261][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/0/UN/4159WYNTHILNQC3Z4L2LUO
+[2025.12.07-23.06.51:261][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/4159WYNTHILNQC3Z4L2LUOCDEF5EA34500DC3D608D2CBE58542162.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/0/UN/4159WYNTHILNQC3Z4L2LUO.uasset'
+[2025.12.07-23.06.51:268][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/C/UT/2X86UNIKNE5FOQ0VDUBXT7
+[2025.12.07-23.06.51:268][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/2X86UNIKNE5FOQ0VDUBXT7A3EA5D5049889DB077989D81B2E6A568.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/C/UT/2X86UNIKNE5FOQ0VDUBXT7.uasset'
+[2025.12.07-23.06.51:273][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/6/FT/4EU61HSXA5M6HNUBF91D9O
+[2025.12.07-23.06.51:273][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/4EU61HSXA5M6HNUBF91D9O648A18194E1A11706F1EAC94DB4498A2.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/6/FT/4EU61HSXA5M6HNUBF91D9O.uasset'
+[2025.12.07-23.06.51:281][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/9/8T/X0EX1UYFYDNOCKZGQ9OTF6
+[2025.12.07-23.06.51:281][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/X0EX1UYFYDNOCKZGQ9OTF670C7A263463DBA5060198E9AC7AEFB74.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/9/8T/X0EX1UYFYDNOCKZGQ9OTF6.uasset'
+[2025.12.07-23.06.51:286][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/9/NA/XY5KPSE8D0P35VZHS7BYEG
+[2025.12.07-23.06.51:286][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/XY5KPSE8D0P35VZHS7BYEGFBF267454776C987F1653CA8409383A7.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/9/NA/XY5KPSE8D0P35VZHS7BYEG.uasset'
+[2025.12.07-23.06.51:291][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/C/EB/HKGP49QJJXPDMQ5Q4JRKX4
+[2025.12.07-23.06.51:291][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/HKGP49QJJXPDMQ5Q4JRKX457E21BF34477E05F1E8CF8AD560A7A52.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/C/EB/HKGP49QJJXPDMQ5Q4JRKX4.uasset'
+[2025.12.07-23.06.51:298][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/6/G5/4EJG59H18KZUKZ6S6X0GKG
+[2025.12.07-23.06.51:299][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/4EJG59H18KZUKZ6S6X0GKGC1CDF524463905DF82B0BCB9E0BCB4D4.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/6/G5/4EJG59H18KZUKZ6S6X0GKG.uasset'
+[2025.12.07-23.06.51:305][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/7/MB/LA59VF1CQIHPN2FUI3KFPR
+[2025.12.07-23.06.51:305][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/LA59VF1CQIHPN2FUI3KFPRE42B1E474C7F7E1C944F35836D2D1317.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/7/MB/LA59VF1CQIHPN2FUI3KFPR.uasset'
+[2025.12.07-23.06.51:310][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/9/P0/0SNNOCGF9YDQUL0SY8I58H
+[2025.12.07-23.06.51:310][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/0SNNOCGF9YDQUL0SY8I58H1A6085BE46553DB3CF798AAD4EA323D4.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/9/P0/0SNNOCGF9YDQUL0SY8I58H.uasset'
+[2025.12.07-23.06.51:317][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/A/XN/H1B8Q2TYGKQ4LLAE6R10QV
+[2025.12.07-23.06.51:317][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/H1B8Q2TYGKQ4LLAE6R10QV3DA26140469429E63FF1A8A48EE23054.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/A/XN/H1B8Q2TYGKQ4LLAE6R10QV.uasset'
+[2025.12.07-23.06.51:323][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/F/4V/TAETLIL82O5O935O80K11J
+[2025.12.07-23.06.51:323][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/TAETLIL82O5O935O80K11J7DBEA2144CEC02D028A119BA67D99767.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/F/4V/TAETLIL82O5O935O80K11J.uasset'
+[2025.12.07-23.06.51:329][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/5/II/O4ZJ9HWX57320XKK3S2CMD
+[2025.12.07-23.06.51:330][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/O4ZJ9HWX57320XKK3S2CMD83E67DA34874ECB7E345988100AD52B7.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/5/II/O4ZJ9HWX57320XKK3S2CMD.uasset'
+[2025.12.07-23.06.51:335][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/C/FE/DCUVZSQC4NA3R4XVYMZ0ZK
+[2025.12.07-23.06.51:335][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/DCUVZSQC4NA3R4XVYMZ0ZK44C8C2CD4FDE4D19F97343A8D16B32F7.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/C/FE/DCUVZSQC4NA3R4XVYMZ0ZK.uasset'
+[2025.12.07-23.06.51:341][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/7/JJ/H2A66N23USN90RRKKZMBUB
+[2025.12.07-23.06.51:341][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/H2A66N23USN90RRKKZMBUB511209B1452B1119C5661CADAB372E4B.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/7/JJ/H2A66N23USN90RRKKZMBUB.uasset'
+[2025.12.07-23.06.51:347][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/9/QW/AMLU65TSFLHBOJIQU0793P
+[2025.12.07-23.06.51:347][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/AMLU65TSFLHBOJIQU0793P386AFB7346F929EB08EF9BA283E0BF23.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/9/QW/AMLU65TSFLHBOJIQU0793P.uasset'
+[2025.12.07-23.06.51:356][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/9/01/I7E45ZE1XWJBI8A6RHZTMR
+[2025.12.07-23.06.51:356][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/I7E45ZE1XWJBI8A6RHZTMRA969D7D843C1BA8529C75BA5D5F2753E.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/9/01/I7E45ZE1XWJBI8A6RHZTMR.uasset'
+[2025.12.07-23.06.51:363][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/9/ED/YKLPTYW2JWFSCRVO0QR899
+[2025.12.07-23.06.51:364][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/YKLPTYW2JWFSCRVO0QR89971D9BC99423D839E4417B9A02EE1B2B0.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/9/ED/YKLPTYW2JWFSCRVO0QR899.uasset'
+[2025.12.07-23.06.51:370][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/8/D6/ROPFAQEIH7RP0XJLCV96CF
+[2025.12.07-23.06.51:370][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/ROPFAQEIH7RP0XJLCV96CF81A3C6AB4C137BB293D5A583D0D9D459.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/8/D6/ROPFAQEIH7RP0XJLCV96CF.uasset'
+[2025.12.07-23.06.51:377][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/6/AQ/DRPC3QYQJXJOH9KB9F5YWU
+[2025.12.07-23.06.51:377][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/DRPC3QYQJXJOH9KB9F5YWU26E3863146BAAA67BFDD33A8D1E4EEE3.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/6/AQ/DRPC3QYQJXJOH9KB9F5YWU.uasset'
+[2025.12.07-23.06.51:383][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/5/EY/ENXLGHEFRIVAM14V9VZ6V5
+[2025.12.07-23.06.51:383][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/ENXLGHEFRIVAM14V9VZ6V57217D10241360B732C20CD9ECBFC4DC9.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/5/EY/ENXLGHEFRIVAM14V9VZ6V5.uasset'
+[2025.12.07-23.06.51:389][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/C/1X/MOO9LBZOPCQT7WC9PDNI1F
+[2025.12.07-23.06.51:389][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/MOO9LBZOPCQT7WC9PDNI1F4E3CE9A3487271E4F4C288ADF90D2158.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/C/1X/MOO9LBZOPCQT7WC9PDNI1F.uasset'
+[2025.12.07-23.06.51:396][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/2/WK/MR1RMLB289YSIPVQ084N7O
+[2025.12.07-23.06.51:396][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/MR1RMLB289YSIPVQ084N7O5683BB454725A9DD5D7CB0AECC3F9855.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/2/WK/MR1RMLB289YSIPVQ084N7O.uasset'
+[2025.12.07-23.06.51:403][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/E/0F/BGRR93SPJ58Q0IN74BF89L
+[2025.12.07-23.06.51:404][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/BGRR93SPJ58Q0IN74BF89L62513097459DAC31EAD72B95484CDD93.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/E/0F/BGRR93SPJ58Q0IN74BF89L.uasset'
+[2025.12.07-23.06.51:410][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/T3/GSZ5HU65ZM6YDID9AGZPMP
+[2025.12.07-23.06.51:410][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/GSZ5HU65ZM6YDID9AGZPMP343A3E474C49F22B3419D6896C37B6A0.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/T3/GSZ5HU65ZM6YDID9AGZPMP.uasset'
+[2025.12.07-23.06.51:417][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/E/HL/UJAL3IW56X666CA062GACD
+[2025.12.07-23.06.51:417][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/UJAL3IW56X666CA062GACD2F2B24DE4C9BFBE2FCE69B9160874800.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/E/HL/UJAL3IW56X666CA062GACD.uasset'
+[2025.12.07-23.06.51:423][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/9/EI/HBGQ5OPHONC39FMQKYH84L
+[2025.12.07-23.06.51:423][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/HBGQ5OPHONC39FMQKYH84LB39D2FFA4451763AD35942B80EFC3E63.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/9/EI/HBGQ5OPHONC39FMQKYH84L.uasset'
+[2025.12.07-23.06.51:429][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/A/3A/H4Y3P6OZTHTJ89SJB7XO8L
+[2025.12.07-23.06.51:429][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/H4Y3P6OZTHTJ89SJB7XO8L8269A8B54C24AAC03B0B478729C7C963.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/A/3A/H4Y3P6OZTHTJ89SJB7XO8L.uasset'
+[2025.12.07-23.06.51:435][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/1B/MMP6KOK26IRBP096ORD5RU
+[2025.12.07-23.06.51:435][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/MMP6KOK26IRBP096ORD5RUE0D2C2314E8CCA30B6A5B0BFA518753D.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/1B/MMP6KOK26IRBP096ORD5RU.uasset'
+[2025.12.07-23.06.51:441][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/6/7W/I7YF7R57SCBCF3A6GKAY0T
+[2025.12.07-23.06.51:441][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/I7YF7R57SCBCF3A6GKAY0T6C922FE34030AD8FF02E178EF5C03389.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/6/7W/I7YF7R57SCBCF3A6GKAY0T.uasset'
+[2025.12.07-23.06.51:447][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/5/HA/3KBCZA8SS956V7OFGQDS2V
+[2025.12.07-23.06.51:447][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/3KBCZA8SS956V7OFGQDS2V2D2232794E9B85A630172EAC609DCA9E.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/5/HA/3KBCZA8SS956V7OFGQDS2V.uasset'
+[2025.12.07-23.06.51:455][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/9/44/MF0BCITJURVK8NPXYE207P
+[2025.12.07-23.06.51:455][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/MF0BCITJURVK8NPXYE207P602F5314404C1FA68B8E90A3AD2C3042.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/9/44/MF0BCITJURVK8NPXYE207P.uasset'
+[2025.12.07-23.06.51:461][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/3/1B/FA7KQ15PB43VZQT24YQ2U4
+[2025.12.07-23.06.51:461][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/FA7KQ15PB43VZQT24YQ2U4EB4C3648473F2E628CD343A70D5993EF.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/3/1B/FA7KQ15PB43VZQT24YQ2U4.uasset'
+[2025.12.07-23.06.51:468][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/A/3P/3WW75WZTSJS1Y8P3Y83NDS
+[2025.12.07-23.06.51:468][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/3WW75WZTSJS1Y8P3Y83NDS31A7A1C44D1DF791A6ECC2866725B94C.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/A/3P/3WW75WZTSJS1Y8P3Y83NDS.uasset'
+[2025.12.07-23.06.51:475][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/7/EK/QA2A31LE1YWHATWWG6P6UO
+[2025.12.07-23.06.51:475][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/QA2A31LE1YWHATWWG6P6UO83E713F347EDED8C98F6EEA87E5E0CC9.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/7/EK/QA2A31LE1YWHATWWG6P6UO.uasset'
+[2025.12.07-23.06.51:482][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/9/JK/X2ABC44PZUROKZZF4P1ZCM
+[2025.12.07-23.06.51:482][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/X2ABC44PZUROKZZF4P1ZCM4D6A953A4C5A5755F2C09A8C0EC4F4A3.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/9/JK/X2ABC44PZUROKZZF4P1ZCM.uasset'
+[2025.12.07-23.06.51:487][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/D/Y0/3VQRUC2BE98UWX6S8OYFHL
+[2025.12.07-23.06.51:487][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/3VQRUC2BE98UWX6S8OYFHL146F7819415016127B39EEB1E9C037DF.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/D/Y0/3VQRUC2BE98UWX6S8OYFHL.uasset'
+[2025.12.07-23.06.51:495][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/TL/RIAG6ARH2EKJRA9G69NZJF
+[2025.12.07-23.06.51:495][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/RIAG6ARH2EKJRA9G69NZJF147E433A4D242B71055C729D906403AF.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/TL/RIAG6ARH2EKJRA9G69NZJF.uasset'
+[2025.12.07-23.06.51:502][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/7/NN/0G0IM9XVYH9BSW23OGE1WP
+[2025.12.07-23.06.51:502][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/0G0IM9XVYH9BSW23OGE1WPB133E58542B71ECD5F58B799131DA267.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/7/NN/0G0IM9XVYH9BSW23OGE1WP.uasset'
+[2025.12.07-23.06.51:508][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/D/5V/VSNCAH0ROC0F13Q14IEKEK
+[2025.12.07-23.06.51:509][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/VSNCAH0ROC0F13Q14IEKEK06E606C14EBAA903562E1F9197AC2C92.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/D/5V/VSNCAH0ROC0F13Q14IEKEK.uasset'
+[2025.12.07-23.06.51:515][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/3/GH/BH2GHN1A8AIKAEGQE9ZP1R
+[2025.12.07-23.06.51:515][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/BH2GHN1A8AIKAEGQE9ZP1RAF96C6D641CC5C35F1914C9981686FA7.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/3/GH/BH2GHN1A8AIKAEGQE9ZP1R.uasset'
+[2025.12.07-23.06.51:521][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/5/7N/ZJAAZHGKW9UWVGQMTTQ19N
+[2025.12.07-23.06.51:521][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/ZJAAZHGKW9UWVGQMTTQ19NCCE576164A8FE6344B5050B09C03D99F.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/5/7N/ZJAAZHGKW9UWVGQMTTQ19N.uasset'
+[2025.12.07-23.06.51:531][214]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/3/MB/0RKST360GYKQ64NBKKWXE2
+[2025.12.07-23.06.51:531][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/0RKST360GYKQ64NBKKWXE22D0B0B03422053F21782138D0E6BE414.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/3/MB/0RKST360GYKQ64NBKKWXE2.uasset'
+[2025.12.07-23.06.51:537][214]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/Exercise06/Exercise06LVL/6/AH/X1E85JKWE5UNDE3O2EUK2G
+[2025.12.07-23.06.51:537][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/X1E85JKWE5UNDE3O2EUK2G84AE475449CB56C0621737944D4632C7.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalObjects__/Exercise06/Exercise06LVL/6/AH/X1E85JKWE5UNDE3O2EUK2G.uasset'
+[2025.12.07-23.06.51:543][214]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/Exercise06/Exercise06LVL/4/AF/5E4KO4494CF0HZ6RSE15L0
+[2025.12.07-23.06.51:543][214]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/5E4KO4494CF0HZ6RSE15L0BBE387C34B469614577DC3889DB6333B.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalObjects__/Exercise06/Exercise06LVL/4/AF/5E4KO4494CF0HZ6RSE15L0.uasset'
+[2025.12.07-23.06.51:558][214]LogFileHelpers: InternalPromptForCheckoutAndSave took 463.142 ms (total: 5.70 sec)
+[2025.12.07-23.06.51:603][214]LogFileHelpers: Saving map 'Exercise06LVL' took 0.749
+[2025.12.07-23.06.51:603][214]Cmd: MAP LOAD FILE="../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/Exercise06LVL.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2025.12.07-23.06.51:633][214]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-23.06.51:633][214]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.06.51:633][214]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson
+[2025.12.07-23.06.51:676][214]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.12.07-23.06.51:681][214]LogUObjectHash: Compacting FUObjectHashTables data took   1.69ms
+[2025.12.07-23.06.51:686][214]LogWorld: UWorld::CleanupWorld for Exercise06LVL, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-23.06.51:686][214]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.06.51:687][214]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Exercise06/Exercise06LVL.Exercise06LVL
+[2025.12.07-23.06.51:723][214]LogUObjectHash: Compacting FUObjectHashTables data took   1.59ms
+[2025.12.07-23.06.51:772][214]LogUObjectHash: Compacting FUObjectHashTables data took   1.57ms
+[2025.12.07-23.06.51:774][214]LogStreaming: Display: FlushAsyncLoading(1756): 1 QueuedPackages, 0 AsyncPackages
+[2025.12.07-23.06.51:780][214]LogAudio: Display: Audio Device (ID: 1) registered with world 'Exercise06LVL'.
+[2025.12.07-23.06.51:780][214]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise06LVL
+[2025.12.07-23.06.51:782][214]LogWorldPartition: ULevel::OnLevelLoaded(Exercise06LVL)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2025.12.07-23.06.51:782][214]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.07-23.06.51:782][214]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Exercise06/Exercise06LVL.Exercise06LVL, World Type = Editor, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.07-23.06.51:839][214]LogWorldPartition: Display: WorldPartition initialize took 56.249 ms (total: 1.01 sec)
+[2025.12.07-23.06.51:901][214]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.12.07-23.06.51:958][214]LogUObjectHash: Compacting FUObjectHashTables data took   1.43ms
+[2025.12.07-23.06.51:967][214]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.12.07-23.06.51:969][214]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.868ms to complete.
+[2025.12.07-23.06.52:110][214]LogContentValidation: Display: Starting to validate 68 assets
+[2025.12.07-23.06.52:110][214]LogContentValidation: Enabled validators:
+[2025.12.07-23.06.52:110][214]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-23.06.52:110][214]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-23.06.52:110][214]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-23.06.52:110][214]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-23.06.52:110][214]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-23.06.52:110][214]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-23.06.52:113][214]AssetCheck: /Game/Exercise06/Exercise06LVL Validating asset
+[2025.12.07-23.06.52:190][214]LogAutomationController: Ignoring very large delta of 14.97 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-23.06.52:190][214]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12114.587891
+[2025.12.07-23.06.52:199][214]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/SourceControl/UncontrolledChangelists.json
+[2025.12.07-23.06.52:606][216]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.07-23.06.53:279][218]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.07-23.06.53:279][218]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12115.466797, Update Interval: 347.176727
+[2025.12.07-23.07.54:010][897]LogActorFactory: Loading ActorFactory Class /Script/Engine.LevelInstance
+[2025.12.07-23.07.57:296][984]Cmd: BRUSH ADD SELECTNEWBRUSH
+[2025.12.07-23.07.59:728][ 44]Cmd: DELETE
+[2025.12.07-23.07.59:735][ 44]Cmd: ACTOR DELETE
+[2025.12.07-23.07.59:779][ 44]LogEditorActor: Deleted Actor: Brush
+[2025.12.07-23.07.59:855][ 44]LogUObjectHash: Compacting FUObjectHashTables data took   3.09ms
+[2025.12.07-23.07.59:868][ 44]LogEditorActor: Deleted 1 Actors (0.098 secs)
+[2025.12.07-23.08.09:405][292]Cmd: DUPLICATE
+[2025.12.07-23.08.09:406][292]Cmd: ACTOR DUPLICATE
+[2025.12.07-23.08.37:687][ 18]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.08.37:687][ 18]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.09.27:948][995]Cmd: DUPLICATE
+[2025.12.07-23.09.27:948][995]Cmd: ACTOR DUPLICATE
+[2025.12.07-23.09.40:795][175]Cmd: DUPLICATE
+[2025.12.07-23.09.40:795][175]Cmd: ACTOR DUPLICATE
+[2025.12.07-23.09.45:308][271]Cmd: DUPLICATE
+[2025.12.07-23.09.45:308][271]Cmd: ACTOR DUPLICATE
+[2025.12.07-23.10.37:312][133]LogUObjectHash: Compacting FUObjectHashTables data took   3.92ms
+[2025.12.07-23.10.38:908][133]LogSlate: Window 'Save Content' being destroyed
+[2025.12.07-23.10.38:940][133]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-23.10.39:107][133]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2025.12.07-23.10.39:116][133]LogSavePackage: Moving output files for package: /Game/Exercise06/Exercise06LVL
+[2025.12.07-23.10.39:117][133]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise06LVL5B06710B42FE43802371D0AAAB23E26C.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/Exercise06LVL.umap'
+[2025.12.07-23.10.39:127][133]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-23.10.39:130][133]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/5/RT/5195CTFH7R5ZIAJQ6ZVWP4
+[2025.12.07-23.10.39:130][133]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/5195CTFH7R5ZIAJQ6ZVWP434A5CA6642D57BCF1569B6B11103E938.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/5/RT/5195CTFH7R5ZIAJQ6ZVWP4.uasset'
+[2025.12.07-23.10.39:137][133]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/P5/1RA8TR6AHQX6K0CRDMDMHM
+[2025.12.07-23.10.39:137][133]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/1RA8TR6AHQX6K0CRDMDMHME91F23BE46529A9A5E851593F08F1898.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/P5/1RA8TR6AHQX6K0CRDMDMHM.uasset'
+[2025.12.07-23.10.39:143][133]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/F/08/ON266NK94ZVDRS6ZUQJAQD
+[2025.12.07-23.10.39:143][133]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/ON266NK94ZVDRS6ZUQJAQD2801CEBB4672FA3F562F3AAA96FA150D.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/F/08/ON266NK94ZVDRS6ZUQJAQD.uasset'
+[2025.12.07-23.10.39:148][133]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/GL/CVP58C66GRO5JIBNT5OEV6
+[2025.12.07-23.10.39:148][133]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/CVP58C66GRO5JIBNT5OEV61C3BB8874C18B3BDF7A45B8CB31FA375.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/GL/CVP58C66GRO5JIBNT5OEV6.uasset'
+[2025.12.07-23.10.39:153][133]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/0/T5/KJKI06LUUQQCPOL5J0P9YL
+[2025.12.07-23.10.39:153][133]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/KJKI06LUUQQCPOL5J0P9YL2D6A1BE145FC73AAE10061B63178B981.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/0/T5/KJKI06LUUQQCPOL5J0P9YL.uasset'
+[2025.12.07-23.10.39:157][133]LogFileHelpers: InternalPromptForCheckoutAndSave took 30.347 ms (total: 5.73 sec)
+[2025.12.07-23.10.39:158][133]LogFileHelpers: Saving map 'Exercise06LVL' took 0.134
+[2025.12.07-23.10.39:162][133]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/P5/1RA8TR6AHQX6K0CRDMDMHM
+[2025.12.07-23.10.39:163][133]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/1RA8TR6AHQX6K0CRDMDMHM632530FA429AD71F4ECE0FBE5F6375EC.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/P5/1RA8TR6AHQX6K0CRDMDMHM.uasset'
+[2025.12.07-23.10.39:168][133]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/F/08/ON266NK94ZVDRS6ZUQJAQD
+[2025.12.07-23.10.39:169][133]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/ON266NK94ZVDRS6ZUQJAQD6D6B42A14DBD3E66570793A71073F40D.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/F/08/ON266NK94ZVDRS6ZUQJAQD.uasset'
+[2025.12.07-23.10.39:174][133]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/GL/CVP58C66GRO5JIBNT5OEV6
+[2025.12.07-23.10.39:174][133]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/CVP58C66GRO5JIBNT5OEV623A3A6E048B5A6CEB7BECBAE58CA348F.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/GL/CVP58C66GRO5JIBNT5OEV6.uasset'
+[2025.12.07-23.10.39:180][133]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/0/T5/KJKI06LUUQQCPOL5J0P9YL
+[2025.12.07-23.10.39:181][133]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/KJKI06LUUQQCPOL5J0P9YLC93684124139ED277A04199F1B5B23B1.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/0/T5/KJKI06LUUQQCPOL5J0P9YL.uasset'
+[2025.12.07-23.10.39:187][133]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/5/RT/5195CTFH7R5ZIAJQ6ZVWP4
+[2025.12.07-23.10.39:188][133]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/5195CTFH7R5ZIAJQ6ZVWP4CA9C936142CD811B70E27C841F8141C4.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/5/RT/5195CTFH7R5ZIAJQ6ZVWP4.uasset'
+[2025.12.07-23.10.39:290][133]LogFileHelpers: InternalPromptForCheckoutAndSave took 351.152 ms (total: 6.08 sec)
+[2025.12.07-23.10.39:378][133]LogContentValidation: Display: Starting to validate 6 assets
+[2025.12.07-23.10.39:378][133]LogContentValidation: Enabled validators:
+[2025.12.07-23.10.39:378][133]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-23.10.39:378][133]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-23.10.39:378][133]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-23.10.39:378][133]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-23.10.39:378][133]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-23.10.39:378][133]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-23.10.39:378][133]AssetCheck: /Game/Exercise06/Exercise06LVL Validating asset
+[2025.12.07-23.10.39:430][133]LogAutomationController: Ignoring very large delta of 2.20 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-23.10.39:433][133]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/SourceControl/UncontrolledChangelists.json
+[2025.12.07-23.11.42:244][473]LogStreaming: Display: FlushAsyncLoading(1823): 1 QueuedPackages, 0 AsyncPackages
+[2025.12.07-23.11.42:253][473]LogStaticMesh: Display: Building static mesh GizmoArrowHandle (Required Memory Estimate: 0.208897 MB)...
+[2025.12.07-23.11.42:273][473]LogStaticMesh: Built static mesh [0.03s] /Engine/InteractiveToolsFramework/Meshes/GizmoArrowHandle.GizmoArrowHandle
+[2025.12.07-23.11.42:290][473]LogStaticMesh: Display: Building static mesh GizmoPlaneHandle (Required Memory Estimate: 0.080549 MB)...
+[2025.12.07-23.11.42:293][473]LogStaticMesh: Built static mesh [0.00s] /Engine/InteractiveToolsFramework/Meshes/GizmoPlaneHandle.GizmoPlaneHandle
+[2025.12.07-23.11.42:301][473]LogStaticMesh: Display: Building static mesh GizmoSphereHandle (Required Memory Estimate: 4.785744 MB)...
+[2025.12.07-23.11.42:316][473]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Engine/InteractiveToolsFramework/Meshes/GizmoSphereHandle) ...
+[2025.12.07-23.11.42:317][473]LogStaticMesh: Built static mesh [0.02s] /Engine/InteractiveToolsFramework/Meshes/GizmoSphereHandle.GizmoSphereHandle
+[2025.12.07-23.11.42:331][473]LogStaticMesh: Display: Building static mesh GizmoQuarterCircleHandle (Required Memory Estimate: 0.364347 MB)...
+[2025.12.07-23.11.42:336][473]LogStaticMesh: Built static mesh [0.01s] /Engine/InteractiveToolsFramework/Meshes/GizmoQuarterCircleHandle.GizmoQuarterCircleHandle
+[2025.12.07-23.11.42:343][473]LogStaticMesh: Display: Building static mesh GizmoFullCircleHandle (Required Memory Estimate: 1.246918 MB)...
+[2025.12.07-23.11.42:351][473]LogStaticMesh: Built static mesh [0.01s] /Engine/InteractiveToolsFramework/Meshes/GizmoFullCircleHandle.GizmoFullCircleHandle
+[2025.12.07-23.11.42:359][473]LogStaticMesh: Display: Building static mesh GizmoBoxHandle (Required Memory Estimate: 0.080549 MB)...
+[2025.12.07-23.11.42:361][473]LogStaticMesh: Built static mesh [0.00s] /Engine/InteractiveToolsFramework/Meshes/GizmoBoxHandle.GizmoBoxHandle
+[2025.12.07-23.11.42:367][473]LogStaticMesh: Display: Building static mesh GizmoBoxArrowHandle (Required Memory Estimate: 0.230252 MB)...
+[2025.12.07-23.11.42:368][473]LogStaticMesh: Built static mesh [0.00s] /Engine/InteractiveToolsFramework/Meshes/GizmoBoxArrowHandle.GizmoBoxArrowHandle
+[2025.12.07-23.11.42:374][473]LogStaticMesh: Display: Building static mesh GizmoCornerHandle (Required Memory Estimate: 0.138775 MB)...
+[2025.12.07-23.11.42:375][473]LogStaticMesh: Built static mesh [0.00s] /Engine/InteractiveToolsFramework/Meshes/GizmoCornerHandle.GizmoCornerHandle
+[2025.12.07-23.13.13:602][449]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12496.005859
+[2025.12.07-23.13.14:598][451]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.07-23.13.14:598][451]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12496.675781, Update Interval: 316.309692
+[2025.12.07-23.14.26:054][748]LogAutomationController: Ignoring very large delta of 2.81 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-23.14.36:607][ 12]LogSlate: Window 'Editor Preferences' being destroyed
+[2025.12.07-23.14.36:703][ 12]LogSlate: Window 'Editor Preferences' being destroyed
+[2025.12.07-23.16.11:436][315]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.TriggerVolume
+[2025.12.07-23.16.11:436][315]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.TriggerVolume
+[2025.12.07-23.16.11:439][315]LogActorFactory: Actor Factory spawned Class /Script/Engine.TriggerVolume as actor: TriggerVolume /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.TriggerVolume_0
+[2025.12.07-23.16.11:451][315]LogActorFactory: Actor Factory spawned Class /Script/Engine.TriggerVolume as actor: TriggerVolume /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.TriggerVolume_0
+[2025.12.07-23.16.14:108][376]LogUObjectHash: Compacting FUObjectHashTables data took   3.12ms
+[2025.12.07-23.16.14:113][376]LogEditorActor: Deleted 0 Actors (0.286 secs)
+[2025.12.07-23.16.14:126][376]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.TriggerVolume
+[2025.12.07-23.16.14:126][376]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.TriggerVolume
+[2025.12.07-23.16.14:142][376]LogActorFactory: Actor Factory spawned Class /Script/Engine.TriggerVolume as actor: TriggerVolume /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.TriggerVolume_UAID_046874FFC5045FA902_1787765692
+[2025.12.07-23.16.14:147][376]LogActorFactory: Actor Factory spawned Class /Script/Engine.TriggerVolume as actor: TriggerVolume /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.TriggerVolume_UAID_046874FFC5045FA902_1787765692
+[2025.12.07-23.16.29:909][517]LogAssetEditorSubsystem: Opening Asset editor for LevelScriptBlueprint /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.Exercise06LVL
+[2025.12.07-23.16.29:910][517]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_13
+[2025.12.07-23.16.32:220][587]LogWorld: UWorld::CleanupWorld for World_11, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-23.16.32:221][587]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.16.32:469][587]LogUObjectHash: Compacting FUObjectHashTables data took   1.85ms
+[2025.12.07-23.16.32:983][615]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2025.12.07-23.16.32:983][615]LogWorld: UWorld::CleanupWorld for World_12, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-23.16.32:983][615]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.16.33:187][615]LogUObjectHash: Compacting FUObjectHashTables data took   1.85ms
+[2025.12.07-23.17.19:746][808]LogUObjectHash: Compacting FUObjectHashTables data took   1.44ms
+[2025.12.07-23.17.38:908][377]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.17.38:909][377]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.17.40:324][452]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1331326688) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.17.42:948][604]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.17.42:948][604]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.17.44:039][661]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1331326688) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.17.45:131][726]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.17.45:131][726]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.17.47:281][849]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1331326688) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.18.00:476][471]LogStreaming: Display: FlushAsyncLoading(1834): 1 QueuedPackages, 0 AsyncPackages
+[2025.12.07-23.18.00:486][471]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2025.12.07-23.18.00:491][471]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2025.12.07-23.18.00:491][471]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.07-23.18.00:491][471]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = Inactive, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.07-23.18.00:537][471]LogWorldPartition: Display: WorldPartition initialize took 46.464 ms (total: 1.05 sec)
+[2025.12.07-23.18.00:543][471]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1381588689) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.18.01:335][518]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1381588689) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.18.01:866][550]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1381588689) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.18.02:284][575]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1381588689) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.18.02:522][589]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1381588689) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.18.02:906][612]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1381588689) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.18.03:606][653]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.18.03:607][653]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.18.07:184][861]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1331326688) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.18.17:865][243]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.18.17:866][243]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.18.26:056][367]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.18.26:056][367]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.18.27:459][447]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1331326688) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.18.44:956][447]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.18.44:958][447]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.18.46:491][529]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1331326688) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.18.53:173][761]Cmd: DELETE
+[2025.12.07-23.18.53:173][761]Cmd: ACTOR DELETE
+[2025.12.07-23.18.53:184][761]LogEditorActor: Actor PointLight is referenced by Exercise06LVL0.
+[2025.12.07-23.18.55:947][761]LogSlate: Window 'Delete Referenced Actor' being destroyed
+[2025.12.07-23.18.55:990][761]LogEditorActor: Deleted Actor: PointLight
+[2025.12.07-23.18.56:036][761]LogUObjectHash: Compacting FUObjectHashTables data took   1.85ms
+[2025.12.07-23.18.56:045][761]LogEditorActor: Deleted 1 Actors (0.073 secs)
+[2025.12.07-23.18.56:167][761]LogAutomationController: Ignoring very large delta of 3.01 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-23.18.58:267][809]Cmd: DELETE
+[2025.12.07-23.18.58:267][809]Cmd: ACTOR DELETE
+[2025.12.07-23.18.58:272][809]LogEditorActor: Deleted Actor: PointLight
+[2025.12.07-23.18.58:339][809]LogUObjectHash: Compacting FUObjectHashTables data took   3.00ms
+[2025.12.07-23.18.58:344][809]LogEditorActor: Deleted 1 Actors (0.076 secs)
+[2025.12.07-23.19.00:005][849]Cmd: DELETE
+[2025.12.07-23.19.00:005][849]Cmd: ACTOR DELETE
+[2025.12.07-23.19.00:006][849]LogEditorActor: Deleted Actor: PointLight
+[2025.12.07-23.19.00:076][849]LogUObjectHash: Compacting FUObjectHashTables data took   2.10ms
+[2025.12.07-23.19.00:079][849]LogEditorActor: Deleted 1 Actors (0.076 secs)
+[2025.12.07-23.19.04:984][978]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.19.04:984][978]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.19.24:123][480]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.19.24:123][480]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.19.25:736][519]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12868.130859
+[2025.12.07-23.19.25:918][524]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.07-23.19.25:919][525]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12868.272461, Update Interval: 354.426086
+[2025.12.07-23.19.41:752][923]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.19.41:752][923]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.19.50:974][154]LogUObjectHash: Compacting FUObjectHashTables data took   3.46ms
+[2025.12.07-23.19.52:117][154]LogSlate: Window 'Save Content' being destroyed
+[2025.12.07-23.19.52:274][154]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-23.19.52:496][154]LogUObjectHash: Compacting FUObjectHashTables data took   1.23ms
+[2025.12.07-23.19.52:549][154]LogUObjectHash: Compacting FUObjectHashTables data took   0.74ms
+[2025.12.07-23.19.52:607][154]LogUObjectHash: Compacting FUObjectHashTables data took   0.74ms
+[2025.12.07-23.19.52:687][154]LogUObjectHash: Compacting FUObjectHashTables data took   1.09ms
+[2025.12.07-23.19.52:716][154]LogSavePackage: Moving output files for package: /Game/Exercise06/Exercise06LVL
+[2025.12.07-23.19.52:718][154]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise06LVL60B9982B45F2AEAA38A612852E24A0F5.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/Exercise06LVL.umap'
+[2025.12.07-23.19.52:736][154]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-23.19.52:745][154]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/T7/NSBR81W2O86SPFCIUTG17Z
+[2025.12.07-23.19.52:745][154]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/NSBR81W2O86SPFCIUTG17Z68CDCFEF4A779711676AE5B1301A23E5.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/T7/NSBR81W2O86SPFCIUTG17Z.uasset'
+[2025.12.07-23.19.52:755][154]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/6/59/U75BZM5VMCNMLAIKBLEY3M
+[2025.12.07-23.19.52:755][154]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/U75BZM5VMCNMLAIKBLEY3MD6F21F34411484B25D66009CA2684E78.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/6/59/U75BZM5VMCNMLAIKBLEY3M.uasset'
+[2025.12.07-23.19.52:766][154]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/E/XT/8C6M8SL6DLPL0DCZTGNX9B
+[2025.12.07-23.19.52:766][154]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/8C6M8SL6DLPL0DCZTGNX9B3B07C01F4F5188D0EFA1EF828B676E61.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/E/XT/8C6M8SL6DLPL0DCZTGNX9B.uasset'
+[2025.12.07-23.19.52:774][154]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/KG/N23LWOVXBPQANRN1MLGPIN
+[2025.12.07-23.19.52:774][154]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/N23LWOVXBPQANRN1MLGPIN7BDFBC3F4E6DB6160F48B4A6545728D6.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/KG/N23LWOVXBPQANRN1MLGPIN.uasset'
+[2025.12.07-23.19.52:780][154]LogFileHelpers: InternalPromptForCheckoutAndSave took 44.311 ms (total: 6.12 sec)
+[2025.12.07-23.19.52:782][154]LogFileHelpers: Saving map 'Exercise06LVL' took 0.171
+[2025.12.07-23.19.52:788][154]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/6/59/U75BZM5VMCNMLAIKBLEY3M
+[2025.12.07-23.19.52:789][154]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/U75BZM5VMCNMLAIKBLEY3M6DC7DA3B4FCE6F1FF8094EA8E1CADEA0.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/6/59/U75BZM5VMCNMLAIKBLEY3M.uasset'
+[2025.12.07-23.19.52:796][154]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/E/XT/8C6M8SL6DLPL0DCZTGNX9B
+[2025.12.07-23.19.52:797][154]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/8C6M8SL6DLPL0DCZTGNX9BC85983654AA8FD29415A0EB685F8A140.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/E/XT/8C6M8SL6DLPL0DCZTGNX9B.uasset'
+[2025.12.07-23.19.52:804][154]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/KG/N23LWOVXBPQANRN1MLGPIN
+[2025.12.07-23.19.52:806][154]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/N23LWOVXBPQANRN1MLGPIN1E5E2C714B42DFF4988E70A3146953FC.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/KG/N23LWOVXBPQANRN1MLGPIN.uasset'
+[2025.12.07-23.19.52:817][154]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise06/Exercise06LVL/1/T7/NSBR81W2O86SPFCIUTG17Z
+[2025.12.07-23.19.52:818][154]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/NSBR81W2O86SPFCIUTG17Z34D6A08C44FCE6E07C6536AC31A5186C.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise06/Exercise06LVL/1/T7/NSBR81W2O86SPFCIUTG17Z.uasset'
+[2025.12.07-23.19.52:842][154]LogFileHelpers: InternalPromptForCheckoutAndSave took 568.745 ms (total: 6.69 sec)
+[2025.12.07-23.19.52:969][154]LogContentValidation: Display: Starting to validate 5 assets
+[2025.12.07-23.19.52:969][154]LogContentValidation: Enabled validators:
+[2025.12.07-23.19.52:969][154]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-23.19.52:969][154]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-23.19.52:969][154]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-23.19.52:969][154]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-23.19.52:969][154]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-23.19.52:969][154]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-23.19.52:969][154]AssetCheck: /Game/Exercise06/Exercise06LVL Validating asset
+[2025.12.07-23.19.53:032][154]LogAutomationController: Ignoring very large delta of 2.13 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-23.19.53:039][154]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/SourceControl/UncontrolledChangelists.json
+[2025.12.07-23.19.56:216][287]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.19.56:216][287]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.19.58:095][391]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1958622693) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.20.03:514][689]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.20.03:516][689]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.20.04:783][756]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1958622693) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.20.05:748][813]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.20.05:749][813]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.20.06:988][880]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1381588689) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.21.03:563][ 15]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.21.03:564][ 15]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.21.04:742][ 69]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1958622693) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.21.07:246][205]LogUObjectHash: Compacting FUObjectHashTables data took   1.69ms
+[2025.12.07-23.21.08:534][266]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.21.08:534][266]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.21.09:855][336]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1958622693) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.21.22:888][ 72]LogUObjectHash: Compacting FUObjectHashTables data took   2.88ms
+[2025.12.07-23.21.26:481][265]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.21.26:482][265]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.21.27:732][334]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1958622693) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.22.59:236][ 94]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.22.59:237][ 94]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.23.00:714][171]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1958622693) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.23.14:065][773]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.23.14:066][773]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.23.15:261][837]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1958622693) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.23.18:572][ 24]LogUObjectHash: Compacting FUObjectHashTables data took   1.85ms
+[2025.12.07-23.24.26:060][457]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.24.26:060][457]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.24.27:084][511]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1958622693) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.24.31:295][751]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.24.31:295][751]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.24.32:303][806]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1958622693) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.24.34:949][945]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.24.34:949][945]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.24.36:155][  9]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1958622693) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.24.39:056][151]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.24.39:056][151]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.24.40:278][219]LogProperty: Warning: Illegal TEXT reference to a private object in external package (PointLight /Game/Exercise06/Exercise06LVL.Exercise06LVL:PersistentLevel.PointLight_UAID_046874FFC5045FA902_1958622693) from referencer (Exercise06LVL_C /Game/Exercise06/Exercise06LVL.Default__Exercise06LVL_C).  Import failed...
+[2025.12.07-23.26.20:092][497]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 13282.541016
+[2025.12.07-23.26.21:093][500]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.07-23.26.21:093][500]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 13283.207031, Update Interval: 314.101379
+[2025.12.07-23.26.57:908][867]LogStreaming: Display: FlushAsyncLoading(1901): 1 QueuedPackages, 0 AsyncPackages
+[2025.12.07-23.27.05:458][867]LogSlate: Window 'New Level' being destroyed
+[2025.12.07-23.27.07:629][867]LogSlate: Window 'Save Content' being destroyed
+[2025.12.07-23.27.07:660][867]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-23.27.07:839][867]LogUObjectHash: Compacting FUObjectHashTables data took   2.38ms
+[2025.12.07-23.27.07:854][867]LogSavePackage: Moving output files for package: /Game/Exercise06/Exercise06LVL
+[2025.12.07-23.27.07:856][867]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise06LVL58D024844DD0FB154DDAF6AE62DC5B96.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/Exercise06LVL.umap'
+[2025.12.07-23.27.07:868][867]LogFileHelpers: All files are already saved.
+[2025.12.07-23.27.07:871][867]LogFileHelpers: Saving map 'Exercise06LVL' took 0.123
+[2025.12.07-23.27.07:889][867]LogFileHelpers: InternalPromptForCheckoutAndSave took 228.595 ms (total: 6.92 sec)
+[2025.12.07-23.27.07:889][867]Cmd: MAP LOAD FILE="../../../Engine/Content/Maps/Templates/Template_Default.umap" TEMPLATE=1 SHOWPROGRESS=1 FEATURELEVEL=4
+[2025.12.07-23.27.07:958][867]LogWorld: UWorld::CleanupWorld for World_13, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-23.27.07:958][867]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.27.08:008][867]LogWorld: UWorld::CleanupWorld for Exercise06LVL, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-23.27.08:009][867]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.27.08:009][867]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Exercise06/Exercise06LVL.Exercise06LVL
+[2025.12.07-23.27.08:078][867]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.12.07-23.27.08:094][867]LogUObjectHash: Compacting FUObjectHashTables data took   1.99ms
+[2025.12.07-23.27.08:102][867]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-23.27.08:104][867]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.27.08:104][867]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson
+[2025.12.07-23.27.08:168][867]LogUObjectHash: Compacting FUObjectHashTables data took   1.78ms
+[2025.12.07-23.27.08:221][867]LogUObjectHash: Compacting FUObjectHashTables data took   1.48ms
+[2025.12.07-23.27.08:312][867]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled_1'.
+[2025.12.07-23.27.08:312][867]LogChaosDD: Creating Chaos Debug Draw Scene for world Untitled_1
+[2025.12.07-23.27.08:456][867]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.12.07-23.27.08:517][867]LogUObjectHash: Compacting FUObjectHashTables data took   1.80ms
+[2025.12.07-23.27.08:522][867]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.12.07-23.27.08:522][867]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.339ms to complete.
+[2025.12.07-23.27.08:626][867]LogContentValidation: Display: Starting to validate 1 assets
+[2025.12.07-23.27.08:626][867]LogContentValidation: Enabled validators:
+[2025.12.07-23.27.08:627][867]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-23.27.08:627][867]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-23.27.08:627][867]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-23.27.08:627][867]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-23.27.08:627][867]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-23.27.08:627][867]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-23.27.08:741][867]LogUObjectHash: Compacting FUObjectHashTables data took   2.06ms
+[2025.12.07-23.27.08:759][867]LogAutomationController: Ignoring very large delta of 11.11 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-23.27.09:409][868]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.07-23.27.29:186][309]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube
+[2025.12.07-23.27.29:187][309]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube
+[2025.12.07-23.27.29:190][309]LogActorFactory: Actor Factory spawned StaticMesh /Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube as actor: StaticMeshActor /Temp/Untitled_1.Untitled_1:PersistentLevel.StaticMeshActor_1
+[2025.12.07-23.27.30:856][350]LogUObjectHash: Compacting FUObjectHashTables data took   1.84ms
+[2025.12.07-23.27.30:862][350]LogEditorActor: Deleted 0 Actors (0.074 secs)
+[2025.12.07-23.27.30:875][350]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube
+[2025.12.07-23.27.30:875][350]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube
+[2025.12.07-23.27.30:876][350]LogActorFactory: Actor Factory spawned StaticMesh /Game/LevelPrototyping/Meshes/SM_Cube.SM_Cube as actor: StaticMeshActor /Temp/Untitled_1.Untitled_1:PersistentLevel.StaticMeshActor_2
+[2025.12.07-23.27.57:184][ 23]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.TriggerVolume
+[2025.12.07-23.27.57:185][ 23]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.TriggerVolume
+[2025.12.07-23.27.57:186][ 23]LogActorFactory: Actor Factory spawned Class /Script/Engine.TriggerVolume as actor: TriggerVolume /Temp/Untitled_1.Untitled_1:PersistentLevel.TriggerVolume_0
+[2025.12.07-23.27.57:189][ 23]LogActorFactory: Actor Factory spawned Class /Script/Engine.TriggerVolume as actor: TriggerVolume /Temp/Untitled_1.Untitled_1:PersistentLevel.TriggerVolume_0
+[2025.12.07-23.28.07:904][300]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.28.07:904][300]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.28.33:370][954]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.28.33:370][954]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.28.53:820][502]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.28.53:820][502]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.29.04:980][789]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.29.04:980][789]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.PointLight
+[2025.12.07-23.29.34:600][552]LogAssetEditorSubsystem: Opening Asset editor for LevelScriptBlueprint /Temp/Untitled_1.Untitled_1:PersistentLevel.Untitled
+[2025.12.07-23.29.34:600][552]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_14
+[2025.12.07-23.30.09:853][420]LogUObjectHash: Compacting FUObjectHashTables data took   2.61ms
+[2025.12.07-23.30.14:540][533]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.30.14:541][533]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.30.18:329][625]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.30.18:329][625]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.30.20:360][671]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.30.20:361][671]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.30.22:644][724]LogSceneOutliner: Outliner Column Item Label does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.30.22:644][724]LogSceneOutliner: Outliner Column Type does not have a localizable name, please specify one to FSceneOutlinerColumnInfo
+[2025.12.07-23.30.45:758][910]LogSlate: Window 'Untitled' being destroyed
+[2025.12.07-23.31.21:829][107]LogUObjectHash: Compacting FUObjectHashTables data took   2.73ms
+[2025.12.07-23.31.26:926][107]LogSlate: Window 'Save Content' being destroyed
+[2025.12.07-23.31.27:047][107]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.07-23.31.36:242][107]LogSlate: Window 'Save Level As' being destroyed
+[2025.12.07-23.31.36:378][107]LogUObjectHash: Compacting FUObjectHashTables data took   0.68ms
+[2025.12.07-23.31.36:394][107]LogSavePackage: Moving output files for package: /Game/Exercise06/Exercise06
+[2025.12.07-23.31.36:394][107]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise06194AE52E49204DA0041F74A21EF4EAAF.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/Exercise06.umap'
+[2025.12.07-23.31.36:407][107]LogFileHelpers: Saving map 'Exercise06' took 0.143
+[2025.12.07-23.31.36:414][107]LogFileHelpers: InternalPromptForCheckoutAndSave took 9.36 sec (total: 16.2 sec)
+[2025.12.07-23.31.36:501][107]LogContentValidation: Display: Starting to validate 1 assets
+[2025.12.07-23.31.36:501][107]LogContentValidation: Enabled validators:
+[2025.12.07-23.31.36:501][107]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.07-23.31.36:501][107]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.07-23.31.36:501][107]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.07-23.31.36:501][107]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.07-23.31.36:501][107]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.07-23.31.36:501][107]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.07-23.31.36:502][107]AssetCheck: /Game/Exercise06/Exercise06 Validating asset
+[2025.12.07-23.31.36:538][107]LogAutomationController: Ignoring very large delta of 14.79 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-23.31.36:543][107]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/SourceControl/UncontrolledChangelists.json
+[2025.12.07-23.31.52:305][485]LogStreaming: Display: FlushAsyncLoading(1904): 1 QueuedPackages, 0 AsyncPackages
+[2025.12.07-23.31.52:475][485]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise06LVL
+[2025.12.07-23.31.52:477][485]LogWorldPartition: ULevel::OnLevelLoaded(Exercise06LVL)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2025.12.07-23.31.52:478][485]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.07-23.31.52:478][485]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Exercise06/Exercise06LVL.Exercise06LVL, World Type = Inactive, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.07-23.31.52:482][485]LogWorldPartition: Display: WorldPartition initialize took 4.588 ms (total: 1.06 sec)
+[2025.12.07-23.31.52:524][485]LogObjectTools: Deleting 1 worlds: /Game/Exercise06/Exercise06LVL.Exercise06LVL
+[2025.12.07-23.31.52:524][485]LogObjectTools: Currently 12 active worlds: /Game/Exercise06/Exercise06.Exercise06, /Engine/Transient.World_0, /Engine/Transient.World_1, /Engine/Transient.World_2, /Engine/Transient.World_3, /Engine/Transient.World_4, /Engine/Transient.World_5, /Engine/Transient.World_6, /Engine/Transient.World_7, /Engine/Transient.World_8, /Engine/Transient.World_9, /Engine/Transient.World_14
+[2025.12.07-23.31.52:590][485]LogUObjectHash: Compacting FUObjectHashTables data took   1.92ms
+[2025.12.07-23.32.05:848][485]LogSlate: Window 'Delete Assets' being destroyed
+[2025.12.07-23.32.05:874][485]LogWorld: UWorld::CleanupWorld for Exercise06LVL, bSessionEnded=true, bCleanupResources=true
+[2025.12.07-23.32.05:874][485]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.07-23.32.05:874][485]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Exercise06/Exercise06LVL.Exercise06LVL
+[2025.12.07-23.32.06:073][485]LogUObjectHash: Compacting FUObjectHashTables data took   1.78ms
+[2025.12.07-23.32.06:125][485]LogUObjectHash: Compacting FUObjectHashTables data took   1.71ms
+[2025.12.07-23.32.06:170][485]LogUObjectHash: Compacting FUObjectHashTables data took   0.83ms
+[2025.12.07-23.32.06:263][485]LogAutomationController: Ignoring very large delta of 14.09 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.07-23.32.07:599][507]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 13630.084961
+[2025.12.07-23.32.07:781][512]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.07-23.32.07:781][512]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 13630.231445, Update Interval: 341.069977
+[2025.12.07-23.32.26:987][718]LogAutomationController: Ignoring very large delta of 10.29 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.08-00.20.42:018][733]LogAutomationController: Ignoring very large delta of 2890.37 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.08-00.20.42:668][734]LogHttp: Warning: 0000029BC46C8500: request failed, libcurl error: 6 (Could not resolve hostname)
+[2025.12.08-00.20.42:668][734]LogHttp: Warning: 0000029BC46C8500: libcurl info message cache 0 (Too old connection (2915 seconds idle), disconnect it)
+[2025.12.08-00.20.42:668][734]LogHttp: Warning: 0000029BC46C8500: libcurl info message cache 1 (Connection 16 seems to be dead)
+[2025.12.08-00.20.42:668][734]LogHttp: Warning: 0000029BC46C8500: libcurl info message cache 2 (shutting down connection #16)
+[2025.12.08-00.20.42:668][734]LogHttp: Warning: 0000029BC46C8500: libcurl info message cache 3 (Recv failure: Connection was reset)
+[2025.12.08-00.20.42:668][734]LogHttp: Warning: 0000029BC46C8500: libcurl info message cache 4 (Send failure: Connection was reset)
+[2025.12.08-00.20.42:668][734]LogHttp: Warning: 0000029BC46C8500: libcurl info message cache 5 (Recv failure: Connection was reset)
+[2025.12.08-00.20.42:668][734]LogHttp: Warning: 0000029BC46C8500: libcurl info message cache 6 (Hostname in DNS cache was stale, zapped)
+[2025.12.08-00.20.42:668][734]LogHttp: Warning: 0000029BC46C8500: libcurl info message cache 7 (Could not resolve host: datarouter.ol.epicgames.com)
+[2025.12.08-00.20.42:668][734]LogHttp: Warning: 0000029BC46C8500: libcurl info message cache 8 (shutting down connection #17)
+[2025.12.08-00.20.42:668][734]LogHttp: Warning: 0000029BC46C8500 POST https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BD92CE678-4C67-6E1E-F2B4-80B060808568%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.6.1-44394996%2B%2B%2BUE5%2BRelease-5.6&UserID=380e22034281a04158e41ea350a2751a%7Cc97e08d8b28447bb8fcdfa69a49ba9f6%7C779c5c02-a3e3-439b-97da-d14ad83b010f&AppEnvironment=datacollector-binary&UploadType=eteventstream completed with reason 'ConnectionError' after 0.27s
+[2025.12.08-00.20.42:668][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FDE00: invalid HTTP response code received. URL: https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7B45FD0E0A-4042-2558-3859-4C98CDCAA225%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FDE00: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FDE00: libcurl info message cache 0 (Too old connection (2909 seconds idle), disconnect it)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FDE00: libcurl info message cache 1 (Connection 39 seems to be dead)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FDE00: libcurl info message cache 2 (Closing connection)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FDE00: libcurl info message cache 3 (Recv failure: Connection was reset)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FDE00: libcurl info message cache 4 (Send failure: Connection was reset)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FDE00: libcurl info message cache 5 (Recv failure: Connection was reset)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FDE00: libcurl info message cache 6 (Hostname in DNS cache was stale, zapped)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FDE00: libcurl info message cache 7 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FDE00: libcurl info message cache 8 (Closing connection)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: invalid HTTP response code received. URL: https://api.epicgames.dev/auth/v1/oauth/token, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 0 (Found bundle for host: 0x29af4880f30 [serially])
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 1 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 2 (Closing connection)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: invalid HTTP response code received. URL: https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: libcurl info message cache 0 (Found bundle for host: 0x29af4880f30 [serially])
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: libcurl info message cache 1 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: libcurl info message cache 2 (Closing connection)
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7B45FD0E0A-4042-2558-3859-4C98CDCAA225%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: Lockout of 1.000000s on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.20.42:669][734]LogEOSSDK: Warning: LogHttp: Lockout of 1.000000s on https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E
+[2025.12.08-00.20.43:994][738]LogEOSSDK: Warning: LogHttp: Retry 1 on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.20.43:994][738]LogEOSSDK: Warning: LogHttp: Retry 1 on https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E
+[2025.12.08-00.20.44:326][739]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: invalid HTTP response code received. URL: https://api.epicgames.dev/auth/v1/oauth/token, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.20.44:326][739]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.20.44:326][739]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 3 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.20.44:326][739]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 4 (Closing connection)
+[2025.12.08-00.20.44:326][739]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: invalid HTTP response code received. URL: https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.20.44:326][739]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.20.44:326][739]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: libcurl info message cache 3 (Found bundle for host: 0x29af4880960 [serially])
+[2025.12.08-00.20.44:326][739]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: libcurl info message cache 4 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.20.44:326][739]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: libcurl info message cache 5 (Closing connection)
+[2025.12.08-00.20.44:326][739]LogEOSSDK: Warning: LogHttp: Lockout of 1.000000s on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.20.44:326][739]LogEOSSDK: Warning: LogHttp: Lockout of 1.000000s on https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E
+[2025.12.08-00.20.45:327][742]LogEOSSDK: Warning: LogHttp: Retry 2 on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.20.45:327][743]LogEOSSDK: Warning: LogHttp: Retry 2 on https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E
+[2025.12.08-00.20.45:661][743]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: invalid HTTP response code received. URL: https://api.epicgames.dev/auth/v1/oauth/token, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.20.45:661][743]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.20.45:661][743]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 5 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.20.45:661][743]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 6 (Closing connection)
+[2025.12.08-00.20.45:661][743]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: invalid HTTP response code received. URL: https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.20.45:661][743]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.20.45:661][743]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: libcurl info message cache 6 (Found bundle for host: 0x29af4880630 [serially])
+[2025.12.08-00.20.45:661][743]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: libcurl info message cache 7 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.20.45:661][743]LogEOSSDK: Warning: LogHttp: 0000029BB79FD800: libcurl info message cache 8 (Closing connection)
+[2025.12.08-00.20.45:661][743]LogEOSSDK: Warning: LogHttp: Lockout of 1.000000s on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.20.45:661][744]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E
+[2025.12.08-00.20.45:661][744]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[Metrics], OperationName=[SendBackendEvent], Url=[<Redacted>]
+[2025.12.08-00.20.46:662][746]LogEOSSDK: Warning: LogHttp: Retry 3 on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.20.46:997][747]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: invalid HTTP response code received. URL: https://api.epicgames.dev/auth/v1/oauth/token, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.20.46:997][747]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.20.46:997][747]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 7 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.20.46:997][747]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 8 (Closing connection)
+[2025.12.08-00.20.46:997][747]LogEOSSDK: Warning: LogHttp: Lockout of 1.000000s on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.41.45:261][749]LogAutomationController: Ignoring very large delta of 1258.26 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.08-00.41.45:261][749]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 17807.753906
+[2025.12.08-00.41.45:261][749]LogEOSSDK: Warning: LogHttp: Retry 4 on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.41.45:601][750]LogHttp: Warning: 0000029BC46C4600: request failed, libcurl error: 6 (Could not resolve hostname)
+[2025.12.08-00.41.45:601][750]LogHttp: Warning: 0000029BC46C4600: libcurl info message cache 0 (Could not resolve host: datarouter.ol.epicgames.com)
+[2025.12.08-00.41.45:601][750]LogHttp: Warning: 0000029BC46C4600: libcurl info message cache 1 (shutting down connection #18)
+[2025.12.08-00.41.45:601][750]LogHttp: Warning: 0000029BC46C4600 POST https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7BD92CE678-4C67-6E1E-F2B4-80B060808568%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.6.1-44394996%2B%2B%2BUE5%2BRelease-5.6&UserID=380e22034281a04158e41ea350a2751a%7Cc97e08d8b28447bb8fcdfa69a49ba9f6%7C779c5c02-a3e3-439b-97da-d14ad83b010f&AppEnvironment=datacollector-binary&UploadType=eteventstream completed with reason 'ConnectionError' after 0.10s
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FF000: invalid HTTP response code received. URL: https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7B45FD0E0A-4042-2558-3859-4C98CDCAA225%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FF000: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FF000: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FF000: libcurl info message cache 1 (Closing connection)
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: invalid HTTP response code received. URL: https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: libcurl info message cache 0 (Found bundle for host: 0x29af48807b0 [serially])
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: libcurl info message cache 1 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: libcurl info message cache 2 (Closing connection)
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: invalid HTTP response code received. URL: https://api.epicgames.dev/auth/v1/oauth/token, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 9 (Found bundle for host: 0x29af48807b0 [serially])
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 10 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.41.45:601][750]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 11 (Closing connection)
+[2025.12.08-00.41.45:601][751]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/telemetry/data/datarouter/api/v1/public/data?SessionID=%7B45FD0E0A-4042-2558-3859-4C98CDCAA225%7D&AppID=EOSSDK.PhaseRelease.ReleaseBuild&AppVersion=1.17.0-41373641%20-%20%2B%2BEOSSDK%2BRelease-1.17.0-CL-41373641&UserID=&AppEnvironment=Production&UploadType=sdkevents
+[2025.12.08-00.41.45:601][751]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.41.45:601][751]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[EOSAuth], OperationName=[TokenGrant], Url=[<Redacted>]
+[2025.12.08-00.41.45:601][751]LogEOSSDK: Warning: LogHttp: Lockout of 1.000000s on https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E
+[2025.12.08-00.41.46:270][752]LogEOSSDK: Warning: LogEOSAnalytics: Unable to get the client auth token. Last result: EOS_NoConnection.
+[2025.12.08-00.41.46:270][752]LogEOSSDK: Warning: LogEOS: SDK Config Product Update Request Failed, Result Code: EOS_NoConnection, Retrying after 38.532059 seconds
+[2025.12.08-00.41.46:605][754]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: invalid HTTP response code received. URL: https://api.epicgames.dev/auth/v1/oauth/token, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.41.46:605][754]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.41.46:605][754]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 0 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.41.46:605][754]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 1 (Closing connection)
+[2025.12.08-00.41.46:605][754]LogEOSSDK: Warning: LogHttp: Retry 1 on https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E
+[2025.12.08-00.41.46:605][754]LogEOSSDK: Warning: LogHttp: Lockout of 1.000000s on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.41.46:938][754]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: invalid HTTP response code received. URL: https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.41.46:938][754]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.41.46:938][754]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: libcurl info message cache 3 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.41.46:938][754]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: libcurl info message cache 4 (Closing connection)
+[2025.12.08-00.41.46:938][754]LogEOSSDK: Warning: LogHttp: Lockout of 1.000000s on https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E
+[2025.12.08-00.41.47:594][756]LogUdpMessaging: Warning: UDP messaging encountered an error. Auto repair routine started for reinitialization
+[2025.12.08-00.41.47:952][758]LogEOSSDK: Warning: LogHttp: Retry 2 on https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E
+[2025.12.08-00.41.47:952][758]LogEOSSDK: Warning: LogHttp: Retry 1 on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.41.48:269][758]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: invalid HTTP response code received. URL: https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.41.48:269][758]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.41.48:269][758]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: libcurl info message cache 5 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.41.48:269][758]LogEOSSDK: Warning: LogHttp: 0000029BB79FF600: libcurl info message cache 6 (Closing connection)
+[2025.12.08-00.41.48:269][758]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: invalid HTTP response code received. URL: https://api.epicgames.dev/auth/v1/oauth/token, HTTP code: 0, content length: 0, actual payload size: 0
+[2025.12.08-00.41.48:269][758]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: request failed, libcurl error: 6 (Couldn't resolve host name)
+[2025.12.08-00.41.48:269][759]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 2 (Found bundle for host: 0x29af4880f60 [serially])
+[2025.12.08-00.41.48:269][759]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 3 (Could not resolve host: api.epicgames.dev)
+[2025.12.08-00.41.48:269][759]LogEOSSDK: Warning: LogHttp: 0000029BB79FE400: libcurl info message cache 4 (Closing connection)
+[2025.12.08-00.41.48:269][759]LogEOSSDK: Warning: LogHttp: Retry exhausted on https://api.epicgames.dev/datarouter/api/v1/public/data/clients?AppID=86f32f1151354e7cb39c12f8ab2c22a3&AppVersion=1.17.0-41373641&AppEnvironment=a01927f7421a4d4995673fe30ef46945&UploadType=eteventstream&SessionID=C9ED92024A93BD071D2DFD992482432E
+[2025.12.08-00.41.48:269][759]LogEOSSDK: Warning: LogEOS: Failed to connect to the backend. ServiceName=[Metrics], OperationName=[SendBackendEvent], Url=[<Redacted>]
+[2025.12.08-00.41.48:269][759]LogEOSSDK: Warning: LogHttp: Lockout of 1.000000s on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.41.49:305][769]LogEOSSDK: Warning: LogHttp: Retry 2 on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.41.49:707][770]LogUdpMessaging: Display: Unicast socket bound to '0.0.0.0:51096'.
+[2025.12.08-00.41.49:725][770]LogUdpMessaging: Display: Added local interface '100.69.164.246' to multicast group '230.0.0.1:6666'
+[2025.12.08-00.41.49:730][770]LogUdpMessaging: Display: Using asynchronous task graph for message deserialization.
+[2025.12.08-00.41.49:742][771]LogEOSSDK: Warning: LogHttp: Success on https://api.epicgames.dev/auth/v1/oauth/token
+[2025.12.08-00.42.24:610][ 81]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 17847.085938
+[2025.12.08-00.42.24:738][ 88]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.08-00.42.24:738][ 88]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 17847.197266, Update Interval: 319.391449
+[2025.12.08-00.43.49:287][859]LogUObjectHash: Compacting FUObjectHashTables data took   1.82ms
+[2025.12.08-00.43.54:584][161]LogUObjectHash: Compacting FUObjectHashTables data took   1.70ms
+[2025.12.08-00.43.55:974][161]LogSlate: Window 'Save Content' being destroyed
+[2025.12.08-00.43.56:003][161]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.08-00.43.56:193][161]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2025.12.08-00.43.56:224][161]LogSavePackage: Moving output files for package: /Game/Exercise06/Exercise06
+[2025.12.08-00.43.56:225][161]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise068B69D34D4966D39A733E8E9C8A09064D.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/Exercise06.umap'
+[2025.12.08-00.43.56:238][161]LogFileHelpers: Saving map 'Exercise06' took 0.131
+[2025.12.08-00.43.56:253][161]LogFileHelpers: InternalPromptForCheckoutAndSave took 253.806 ms (total: 16.5 sec)
+[2025.12.08-00.43.56:350][161]LogContentValidation: Display: Starting to validate 1 assets
+[2025.12.08-00.43.56:351][161]LogContentValidation: Enabled validators:
+[2025.12.08-00.43.56:351][161]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.08-00.43.56:351][161]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.08-00.43.56:351][161]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.08-00.43.56:351][161]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.08-00.43.56:351][161]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.08-00.43.56:351][161]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.08-00.43.56:351][161]AssetCheck: /Game/Exercise06/Exercise06 Validating asset
+[2025.12.08-00.43.58:792][244]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.12.08-00.43.58:801][244]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.12.08-00.43.58:802][244]LogPlayLevel: Display: Creating online subsystem for client :Context_22
+[2025.12.08-00.43.58:807][244]LogOnline: OSS: Created online subsystem instance for: :Context_22
+[2025.12.08-00.43.58:872][245]LogPlayLevel: Creating play world package: /Game/Exercise06/UEDPIE_0_Exercise06
+[2025.12.08-00.43.58:876][245]LogPlayLevel: PIE: StaticDuplicateObject took: (0.007064s)
+[2025.12.08-00.43.58:876][245]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Exercise06/Exercise06.Exercise06 to /Game/Exercise06/UEDPIE_0_Exercise06.Exercise06 (0.007274s)
+[2025.12.08-00.43.58:927][245]LogUObjectHash: Compacting FUObjectHashTables data took   2.40ms
+[2025.12.08-00.43.58:932][245]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise06
+[2025.12.08-00.43.58:933][245]LogPlayLevel: PIE: World Init took: (0.003234s)
+[2025.12.08-00.43.58:935][245]LogAudio: Display: Creating Audio Device:                 Id: 8, Scope: Unique, Realtime: True
+[2025.12.08-00.43.58:935][245]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.12.08-00.43.58:935][245]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.12.08-00.43.58:935][245]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.12.08-00.43.58:935][245]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.12.08-00.43.58:935][245]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.12.08-00.43.58:935][245]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.12.08-00.43.58:935][245]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.12.08-00.43.58:935][245]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.12.08-00.43.58:937][245]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.12.08-00.43.58:937][245]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.12.08-00.43.58:937][245]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.12.08-00.43.58:943][245]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.12.08-00.43.59:010][245]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2025.12.08-00.43.59:011][245]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.12.08-00.43.59:011][245]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.12.08-00.43.59:011][245]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.12.08-00.43.59:013][245]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=8
+[2025.12.08-00.43.59:013][245]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=8
+[2025.12.08-00.43.59:018][245]LogInit: FAudioDevice initialized with ID 8.
+[2025.12.08-00.43.59:018][245]LogAudio: Display: Audio Device (ID: 8) registered with world 'Exercise06'.
+[2025.12.08-00.43.59:018][245]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=8
+[2025.12.08-00.43.59:018][245]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=8
+[2025.12.08-00.43.59:018][245]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 8
+[2025.12.08-00.43.59:060][245]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.12.08-00.43.59:063][245]LogWorld: Bringing World /Game/Exercise06/UEDPIE_0_Exercise06.Exercise06 up for play (max tick rate 60) at 2025.12.07-19.43.59
+[2025.12.08-00.43.59:063][245]LogWorld: Bringing up level for play took: 0.002060
+[2025.12.08-00.43.59:089][245]PIE: Server logged in
+[2025.12.08-00.43.59:093][245]PIE: Play in editor total start time 0.292 seconds.
+[2025.12.08-00.44.00:193][246]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.08-00.44.08:983][446]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-00.44.08:983][446]LogWorld: BeginTearingDown for /Game/Exercise06/UEDPIE_0_Exercise06
+[2025.12.08-00.44.08:985][446]LogWorld: UWorld::CleanupWorld for Exercise06, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-00.44.08:991][446]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.44.09:002][446]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.12.08-00.44.09:017][446]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.44.09:096][446]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-00.44.09:096][446]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 8
+[2025.12.08-00.44.09:101][446]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8, StreamState=4
+[2025.12.08-00.44.09:107][446]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8, StreamState=2
+[2025.12.08-00.44.09:144][446]LogUObjectHash: Compacting FUObjectHashTables data took   3.19ms
+[2025.12.08-00.44.09:321][447]LogPlayLevel: Display: Destroying online subsystem :Context_22
