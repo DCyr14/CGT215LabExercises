@@ -4070,3 +4070,361 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2025.12.08-00.44.09:107][446]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=8, StreamState=2
 [2025.12.08-00.44.09:144][446]LogUObjectHash: Compacting FUObjectHashTables data took   3.19ms
 [2025.12.08-00.44.09:321][447]LogPlayLevel: Display: Destroying online subsystem :Context_22
+[2025.12.08-00.44.34:034][540]LogAudioMixer: Display: Audio Buffer Underrun (starvation) detected. InstanceID=1
+[2025.12.08-00.46.00:340][261]LogSlate: Window 'Pick Parent Class' being destroyed
+[2025.12.08-00.46.00:395][261]LogAutomationController: Ignoring very large delta of 24.44 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.08-00.46.17:862][425]LogSlate: Window 'Pick Parent Class' being destroyed
+[2025.12.08-00.46.17:919][425]LogAutomationController: Ignoring very large delta of 5.50 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.08-00.46.34:659][650]LogContentBrowser: Deferred new asset file creation: NewUserDefinedEnum
+[2025.12.08-00.46.34:684][650]LogContentBrowser: Creating deferred item: NewUserDefinedEnum
+[2025.12.08-00.46.34:716][651]LogContentBrowser: Renaming the item being created (Deferred Item: NewUserDefinedEnum).
+[2025.12.08-00.46.37:359][692]LogContentBrowser: Attempting asset rename: NewUserDefinedEnum -> NewUserDefinedEnum
+[2025.12.08-00.46.37:372][692]LogContentBrowser: End creating deferred item NewUserDefinedEnum
+[2025.12.08-00.46.43:736][848]LogContentBrowser: Attempting asset rename: NewUserDefinedEnum -> EMeshType
+[2025.12.08-00.46.44:829][848]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.08-00.46.44:830][848]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Exercise06/EMeshType] ([1] browsable assets)...
+[2025.12.08-00.46.44:830][848]OBJ SavePackage: Finished generating thumbnails for package [/Game/Exercise06/EMeshType]
+[2025.12.08-00.46.44:830][848]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Exercise06/EMeshType" FILE="../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/EMeshType.uasset" SILENT=true
+[2025.12.08-00.46.44:833][848]LogSavePackage: Moving output files for package: /Game/Exercise06/EMeshType
+[2025.12.08-00.46.44:834][848]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/EMeshTypeE5328AE4450775293C3728A8BC2E3723.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/EMeshType.uasset'
+[2025.12.08-00.46.44:836][848]LogFileHelpers: InternalPromptForCheckoutAndSave took 6.611 ms (total: 16.5 sec)
+[2025.12.08-00.46.44:934][848]LogUObjectHash: Compacting FUObjectHashTables data took   1.92ms
+[2025.12.08-00.46.44:990][848]LogUObjectHash: Compacting FUObjectHashTables data took   1.75ms
+[2025.12.08-00.46.45:035][848]LogUObjectHash: Compacting FUObjectHashTables data took   0.86ms
+[2025.12.08-00.46.45:144][848]LogContentValidation: Display: Starting to validate 1 assets
+[2025.12.08-00.46.45:144][848]LogContentValidation: Enabled validators:
+[2025.12.08-00.46.45:144][848]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.08-00.46.45:144][848]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.08-00.46.45:144][848]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.08-00.46.45:144][848]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.08-00.46.45:144][848]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.08-00.46.45:144][848]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.08-00.46.45:144][848]AssetCheck: /Game/Exercise06/EMeshType Validating asset
+[2025.12.08-00.46.45:195][848]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/SourceControl/UncontrolledChangelists.json
+[2025.12.08-00.46.51:796][899]LogAssetEditorSubsystem: Opening Asset editor for UserDefinedEnum /Game/Exercise06/EMeshType.EMeshType
+[2025.12.08-00.47.27:343][329]LogSlate: Window 'Pick Parent Class' being destroyed
+[2025.12.08-00.47.27:371][329]LogContentBrowser: Deferred new asset file creation: NewBlueprint
+[2025.12.08-00.47.27:382][329]LogContentBrowser: Creating deferred item: NewBlueprint
+[2025.12.08-00.47.27:407][330]LogContentBrowser: Renaming the item being created (Deferred Item: NewBlueprint).
+[2025.12.08-00.47.31:447][573]LogContentBrowser: Attempting asset rename: NewBlueprint -> BP_Enum
+[2025.12.08-00.47.31:467][573]LogContentBrowser: End creating deferred item NewBlueprint
+[2025.12.08-00.47.36:392][657]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/Exercise06/BP_Enum.BP_Enum
+[2025.12.08-00.47.36:394][657]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_15
+[2025.12.08-00.48.41:237][400]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 18223.761719
+[2025.12.08-00.48.41:356][407]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.08-00.48.41:356][407]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 18223.863281, Update Interval: 324.734650
+[2025.12.08-00.50.40:232][991]LogUObjectHash: Compacting FUObjectHashTables data took   3.06ms
+[2025.12.08-00.51.02:679][321]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Exercise06/BP_Enum.BP_Enum_C
+[2025.12.08-00.51.02:679][321]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Exercise06/BP_Enum.BP_Enum_C
+[2025.12.08-00.51.02:681][321]LogActorFactory: Actor Factory spawned Blueprint /Game/Exercise06/BP_Enum.BP_Enum as actor: BP_Enum_C /Game/Exercise06/Exercise06.Exercise06:PersistentLevel.BP_Enum_C_0
+[2025.12.08-00.51.02:682][321]LogActorFactory: Actor Factory spawned Blueprint /Game/Exercise06/BP_Enum.BP_Enum as actor: BP_Enum_C /Game/Exercise06/Exercise06.Exercise06:PersistentLevel.BP_Enum_C_0
+[2025.12.08-00.51.03:654][344]LogUObjectHash: Compacting FUObjectHashTables data took   2.09ms
+[2025.12.08-00.51.03:728][344]LogEditorActor: Deleted 0 Actors (0.146 secs)
+[2025.12.08-00.51.03:745][344]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Exercise06/BP_Enum.BP_Enum_C
+[2025.12.08-00.51.03:745][344]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Exercise06/BP_Enum.BP_Enum_C
+[2025.12.08-00.51.03:752][344]LogActorFactory: Actor Factory spawned Blueprint /Game/Exercise06/BP_Enum.BP_Enum as actor: BP_Enum_C /Game/Exercise06/Exercise06.Exercise06:PersistentLevel.BP_Enum_C_1
+[2025.12.08-00.51.03:755][344]LogActorFactory: Actor Factory spawned Blueprint /Game/Exercise06/BP_Enum.BP_Enum as actor: BP_Enum_C /Game/Exercise06/Exercise06.Exercise06:PersistentLevel.BP_Enum_C_1
+[2025.12.08-00.51.14:307][549]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Exercise06/BP_Enum.BP_Enum_C
+[2025.12.08-00.51.14:308][549]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Exercise06/BP_Enum.BP_Enum_C
+[2025.12.08-00.51.14:311][549]LogActorFactory: Actor Factory spawned Blueprint /Game/Exercise06/BP_Enum.BP_Enum as actor: BP_Enum_C /Game/Exercise06/Exercise06.Exercise06:PersistentLevel.BP_Enum_C_2
+[2025.12.08-00.51.14:314][549]LogActorFactory: Actor Factory spawned Blueprint /Game/Exercise06/BP_Enum.BP_Enum as actor: BP_Enum_C /Game/Exercise06/Exercise06.Exercise06:PersistentLevel.BP_Enum_C_2
+[2025.12.08-00.51.15:516][576]LogUObjectHash: Compacting FUObjectHashTables data took   1.90ms
+[2025.12.08-00.51.15:523][576]LogEditorActor: Deleted 0 Actors (0.068 secs)
+[2025.12.08-00.51.15:540][576]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Exercise06/BP_Enum.BP_Enum_C
+[2025.12.08-00.51.15:540][576]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Exercise06/BP_Enum.BP_Enum_C
+[2025.12.08-00.51.15:545][576]LogActorFactory: Actor Factory spawned Blueprint /Game/Exercise06/BP_Enum.BP_Enum as actor: BP_Enum_C /Game/Exercise06/Exercise06.Exercise06:PersistentLevel.BP_Enum_C_3
+[2025.12.08-00.51.15:547][576]LogActorFactory: Actor Factory spawned Blueprint /Game/Exercise06/BP_Enum.BP_Enum as actor: BP_Enum_C /Game/Exercise06/Exercise06.Exercise06:PersistentLevel.BP_Enum_C_3
+[2025.12.08-00.51.18:271][629]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Exercise06/BP_Enum.BP_Enum_C
+[2025.12.08-00.51.18:271][629]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Exercise06/BP_Enum.BP_Enum_C
+[2025.12.08-00.51.18:274][629]LogActorFactory: Actor Factory spawned Blueprint /Game/Exercise06/BP_Enum.BP_Enum as actor: BP_Enum_C /Game/Exercise06/Exercise06.Exercise06:PersistentLevel.BP_Enum_C_4
+[2025.12.08-00.51.18:276][629]LogActorFactory: Actor Factory spawned Blueprint /Game/Exercise06/BP_Enum.BP_Enum as actor: BP_Enum_C /Game/Exercise06/Exercise06.Exercise06:PersistentLevel.BP_Enum_C_4
+[2025.12.08-00.51.20:076][663]LogUObjectHash: Compacting FUObjectHashTables data took   2.20ms
+[2025.12.08-00.51.20:085][663]LogEditorActor: Deleted 0 Actors (0.079 secs)
+[2025.12.08-00.51.20:104][663]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Exercise06/BP_Enum.BP_Enum_C
+[2025.12.08-00.51.20:104][663]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/Exercise06/BP_Enum.BP_Enum_C
+[2025.12.08-00.51.20:112][663]LogActorFactory: Actor Factory spawned Blueprint /Game/Exercise06/BP_Enum.BP_Enum as actor: BP_Enum_C /Game/Exercise06/Exercise06.Exercise06:PersistentLevel.BP_Enum_C_5
+[2025.12.08-00.51.20:116][663]LogActorFactory: Actor Factory spawned Blueprint /Game/Exercise06/BP_Enum.BP_Enum as actor: BP_Enum_C /Game/Exercise06/Exercise06.Exercise06:PersistentLevel.BP_Enum_C_5
+[2025.12.08-00.51.23:690][742]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.12.08-00.51.23:743][742]LogPlayLevel: [PlayLevel] Compiling PROTO_BP_AnimBlueprint_0 before play...
+[2025.12.08-00.51.23:849][742]LogUObjectHash: Compacting FUObjectHashTables data took   2.16ms
+[2025.12.08-00.51.23:855][742]LogPlayLevel: PlayLevel: Blueprint regeneration took 137 ms (1 blueprints)
+[2025.12.08-00.51.23:856][742]LogPlayLevel: Display: Creating online subsystem for client :Context_24
+[2025.12.08-00.51.23:863][742]LogOnline: OSS: Created online subsystem instance for: :Context_24
+[2025.12.08-00.51.23:908][743]LogPlayLevel: Creating play world package: /Game/Exercise06/UEDPIE_0_Exercise06
+[2025.12.08-00.51.23:923][743]LogPlayLevel: PIE: StaticDuplicateObject took: (0.013198s)
+[2025.12.08-00.51.23:923][743]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Exercise06/Exercise06.Exercise06 to /Game/Exercise06/UEDPIE_0_Exercise06.Exercise06 (0.013350s)
+[2025.12.08-00.51.23:980][743]LogUObjectHash: Compacting FUObjectHashTables data took   2.22ms
+[2025.12.08-00.51.23:983][743]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise06
+[2025.12.08-00.51.23:989][743]LogPlayLevel: PIE: World Init took: (0.005132s)
+[2025.12.08-00.51.23:991][743]LogAudio: Display: Creating Audio Device:                 Id: 9, Scope: Unique, Realtime: True
+[2025.12.08-00.51.23:991][743]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.12.08-00.51.23:991][743]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.12.08-00.51.23:991][743]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.12.08-00.51.23:991][743]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.12.08-00.51.23:991][743]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.12.08-00.51.23:991][743]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.12.08-00.51.23:991][743]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.12.08-00.51.23:991][743]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.12.08-00.51.23:991][743]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.12.08-00.51.23:991][743]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.12.08-00.51.23:991][743]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.12.08-00.51.23:997][743]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.12.08-00.51.24:065][743]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2025.12.08-00.51.24:066][743]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.12.08-00.51.24:067][743]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.12.08-00.51.24:067][743]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.12.08-00.51.24:070][743]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=9
+[2025.12.08-00.51.24:070][743]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=9
+[2025.12.08-00.51.24:076][743]LogInit: FAudioDevice initialized with ID 9.
+[2025.12.08-00.51.24:076][743]LogAudio: Display: Audio Device (ID: 9) registered with world 'Exercise06'.
+[2025.12.08-00.51.24:076][743]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=9
+[2025.12.08-00.51.24:076][743]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 9
+[2025.12.08-00.51.24:079][743]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=9
+[2025.12.08-00.51.24:093][743]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.12.08-00.51.24:099][743]LogWorld: Bringing World /Game/Exercise06/UEDPIE_0_Exercise06.Exercise06 up for play (max tick rate 60) at 2025.12.07-19.51.24
+[2025.12.08-00.51.24:102][743]LogWorld: Bringing up level for play took: 0.005779
+[2025.12.08-00.51.24:123][743]PIE: Server logged in
+[2025.12.08-00.51.24:128][743]PIE: Play in editor total start time 0.423 seconds.
+[2025.12.08-00.51.25:113][744]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.08-00.51.31:290][859]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-00.51.31:290][859]LogWorld: BeginTearingDown for /Game/Exercise06/UEDPIE_0_Exercise06
+[2025.12.08-00.51.31:292][859]LogWorld: UWorld::CleanupWorld for Exercise06, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-00.51.31:293][859]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.51.31:322][859]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.12.08-00.51.31:338][859]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.51.31:401][859]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-00.51.31:402][859]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 9
+[2025.12.08-00.51.31:402][859]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=9, StreamState=4
+[2025.12.08-00.51.31:409][859]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=9, StreamState=2
+[2025.12.08-00.51.31:432][859]LogUObjectHash: Compacting FUObjectHashTables data took   4.00ms
+[2025.12.08-00.51.31:557][860]LogPlayLevel: Display: Destroying online subsystem :Context_24
+[2025.12.08-00.51.35:020][935]LogUObjectHash: Compacting FUObjectHashTables data took   1.68ms
+[2025.12.08-00.51.36:669][935]LogSlate: Window 'Save Content' being destroyed
+[2025.12.08-00.51.36:698][935]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.08-00.51.36:892][935]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2025.12.08-00.51.36:932][935]LogSavePackage: Moving output files for package: /Game/Exercise06/Exercise06
+[2025.12.08-00.51.36:933][935]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise0687C3EFC043D76B13EB8D6BA93F983337.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/Exercise06.umap'
+[2025.12.08-00.51.36:950][935]LogFileHelpers: Saving map 'Exercise06' took 0.147
+[2025.12.08-00.51.36:951][935]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Exercise06/BP_Enum] ([2] browsable assets)...
+[2025.12.08-00.51.36:951][935]OBJ SavePackage: Finished generating thumbnails for package [/Game/Exercise06/BP_Enum]
+[2025.12.08-00.51.36:951][935]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Exercise06/BP_Enum" FILE="../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/BP_Enum.uasset" SILENT=true
+[2025.12.08-00.51.36:969][935]LogSavePackage: Moving output files for package: /Game/Exercise06/BP_Enum
+[2025.12.08-00.51.36:969][935]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/BP_Enum20C16FC94B2C4ACB7EE97EA15AEE4BD7.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/BP_Enum.uasset'
+[2025.12.08-00.51.36:979][935]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Exercise06/EMeshType] ([1] browsable assets)...
+[2025.12.08-00.51.36:979][935]OBJ SavePackage: Finished generating thumbnails for package [/Game/Exercise06/EMeshType]
+[2025.12.08-00.51.36:979][935]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Exercise06/EMeshType" FILE="../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/EMeshType.uasset" SILENT=true
+[2025.12.08-00.51.36:982][935]LogSavePackage: Moving output files for package: /Game/Exercise06/EMeshType
+[2025.12.08-00.51.36:984][935]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/EMeshType12A6E93044E8D324EBFD9A91D8561F99.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/EMeshType.uasset'
+[2025.12.08-00.51.37:084][935]LogFileHelpers: InternalPromptForCheckoutAndSave took 387.664 ms (total: 16.9 sec)
+[2025.12.08-00.51.37:180][935]LogContentValidation: Display: Starting to validate 3 assets
+[2025.12.08-00.51.37:180][935]LogContentValidation: Enabled validators:
+[2025.12.08-00.51.37:180][935]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.08-00.51.37:180][935]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.08-00.51.37:180][935]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.08-00.51.37:180][935]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.08-00.51.37:180][935]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.08-00.51.37:180][935]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.08-00.51.37:180][935]AssetCheck: /Game/Exercise06/Exercise06 Validating asset
+[2025.12.08-00.51.37:180][935]AssetCheck: /Game/Exercise06/BP_Enum Validating asset
+[2025.12.08-00.51.37:181][935]AssetCheck: /Game/Exercise06/EMeshType Validating asset
+[2025.12.08-00.51.37:219][935]LogAutomationController: Ignoring very large delta of 2.29 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.08-00.51.37:224][935]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/SourceControl/UncontrolledChangelists.json
+[2025.12.08-00.51.38:943][961]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.12.08-00.51.38:950][961]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.12.08-00.51.38:951][961]LogPlayLevel: Display: Creating online subsystem for client :Context_25
+[2025.12.08-00.51.38:955][961]LogOnline: OSS: Created online subsystem instance for: :Context_25
+[2025.12.08-00.51.38:984][962]LogPlayLevel: Creating play world package: /Game/Exercise06/UEDPIE_0_Exercise06
+[2025.12.08-00.51.38:989][962]LogPlayLevel: PIE: StaticDuplicateObject took: (0.006163s)
+[2025.12.08-00.51.38:989][962]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Exercise06/Exercise06.Exercise06 to /Game/Exercise06/UEDPIE_0_Exercise06.Exercise06 (0.006255s)
+[2025.12.08-00.51.39:081][962]LogUObjectHash: Compacting FUObjectHashTables data took   2.56ms
+[2025.12.08-00.51.39:082][962]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise06
+[2025.12.08-00.51.39:085][962]LogPlayLevel: PIE: World Init took: (0.002872s)
+[2025.12.08-00.51.39:087][962]LogAudio: Display: Creating Audio Device:                 Id: 10, Scope: Unique, Realtime: True
+[2025.12.08-00.51.39:087][962]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.12.08-00.51.39:087][962]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.12.08-00.51.39:087][962]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.12.08-00.51.39:087][962]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.12.08-00.51.39:087][962]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.12.08-00.51.39:087][962]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.12.08-00.51.39:087][962]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.12.08-00.51.39:087][962]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.12.08-00.51.39:087][962]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.12.08-00.51.39:087][962]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.12.08-00.51.39:087][962]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.12.08-00.51.39:091][962]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.12.08-00.51.39:117][962]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2025.12.08-00.51.39:118][962]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.12.08-00.51.39:118][962]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.12.08-00.51.39:118][962]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.12.08-00.51.39:119][962]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=10
+[2025.12.08-00.51.39:119][962]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=10
+[2025.12.08-00.51.39:121][962]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=10
+[2025.12.08-00.51.39:121][962]LogInit: FAudioDevice initialized with ID 10.
+[2025.12.08-00.51.39:121][962]LogAudio: Display: Audio Device (ID: 10) registered with world 'Exercise06'.
+[2025.12.08-00.51.39:121][962]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 10
+[2025.12.08-00.51.39:122][962]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=10
+[2025.12.08-00.51.39:127][962]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.12.08-00.51.39:130][962]LogWorld: Bringing World /Game/Exercise06/UEDPIE_0_Exercise06.Exercise06 up for play (max tick rate 60) at 2025.12.07-19.51.39
+[2025.12.08-00.51.39:130][962]LogWorld: Bringing up level for play took: 0.001278
+[2025.12.08-00.51.39:136][962]PIE: Server logged in
+[2025.12.08-00.51.39:139][962]PIE: Play in editor total start time 0.189 seconds.
+[2025.12.08-00.51.39:348][963]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.08-00.51.44:740][107]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-00.51.44:740][107]LogWorld: BeginTearingDown for /Game/Exercise06/UEDPIE_0_Exercise06
+[2025.12.08-00.51.44:740][107]LogWorld: UWorld::CleanupWorld for Exercise06, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-00.51.44:741][107]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.51.44:748][107]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.12.08-00.51.44:768][107]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.51.44:820][107]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-00.51.44:820][107]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 10
+[2025.12.08-00.51.44:821][107]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=10, StreamState=4
+[2025.12.08-00.51.44:826][107]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=10, StreamState=2
+[2025.12.08-00.51.44:835][107]LogUObjectHash: Compacting FUObjectHashTables data took   2.03ms
+[2025.12.08-00.51.44:950][108]LogPlayLevel: Display: Destroying online subsystem :Context_25
+[2025.12.08-00.52.11:749][873]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_16
+[2025.12.08-00.52.16:229][  7]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.12.08-00.52.16:242][  7]LogPlayLevel: [PlayLevel] Compiling BP_Enum before play...
+[2025.12.08-00.52.16:398][  7]LogUObjectHash: Compacting FUObjectHashTables data took   2.40ms
+[2025.12.08-00.52.16:402][  7]LogPlayLevel: PlayLevel: Blueprint regeneration took 162 ms (1 blueprints)
+[2025.12.08-00.52.16:402][  7]LogPlayLevel: Display: Creating online subsystem for client :Context_27
+[2025.12.08-00.52.16:408][  7]LogOnline: OSS: Created online subsystem instance for: :Context_27
+[2025.12.08-00.52.16:436][  8]LogPlayLevel: Creating play world package: /Game/Exercise06/UEDPIE_0_Exercise06
+[2025.12.08-00.52.16:444][  8]LogPlayLevel: PIE: StaticDuplicateObject took: (0.007765s)
+[2025.12.08-00.52.16:444][  8]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Exercise06/Exercise06.Exercise06 to /Game/Exercise06/UEDPIE_0_Exercise06.Exercise06 (0.007841s)
+[2025.12.08-00.52.16:490][  8]LogUObjectHash: Compacting FUObjectHashTables data took   1.66ms
+[2025.12.08-00.52.16:493][  8]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise06
+[2025.12.08-00.52.16:499][  8]LogPlayLevel: PIE: World Init took: (0.004939s)
+[2025.12.08-00.52.16:500][  8]LogAudio: Display: Creating Audio Device:                 Id: 11, Scope: Unique, Realtime: True
+[2025.12.08-00.52.16:500][  8]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.12.08-00.52.16:500][  8]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.12.08-00.52.16:500][  8]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.12.08-00.52.16:500][  8]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.12.08-00.52.16:501][  8]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.12.08-00.52.16:501][  8]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.12.08-00.52.16:501][  8]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.12.08-00.52.16:501][  8]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.12.08-00.52.16:501][  8]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.12.08-00.52.16:501][  8]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.12.08-00.52.16:501][  8]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.12.08-00.52.16:505][  8]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.12.08-00.52.16:549][  8]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2025.12.08-00.52.16:550][  8]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.12.08-00.52.16:550][  8]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.12.08-00.52.16:550][  8]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.12.08-00.52.16:553][  8]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=11
+[2025.12.08-00.52.16:553][  8]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=11
+[2025.12.08-00.52.16:557][  8]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=11
+[2025.12.08-00.52.16:559][  8]LogInit: FAudioDevice initialized with ID 11.
+[2025.12.08-00.52.16:559][  8]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=11
+[2025.12.08-00.52.16:559][  8]LogAudio: Display: Audio Device (ID: 11) registered with world 'Exercise06'.
+[2025.12.08-00.52.16:559][  8]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 11
+[2025.12.08-00.52.16:566][  8]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.12.08-00.52.16:568][  8]LogWorld: Bringing World /Game/Exercise06/UEDPIE_0_Exercise06.Exercise06 up for play (max tick rate 60) at 2025.12.07-19.52.16
+[2025.12.08-00.52.16:569][  8]LogWorld: Bringing up level for play took: 0.001907
+[2025.12.08-00.52.16:579][  8]PIE: Server logged in
+[2025.12.08-00.52.16:583][  8]PIE: Play in editor total start time 0.344 seconds.
+[2025.12.08-00.52.16:901][  9]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.08-00.52.20:011][ 64]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-00.52.20:011][ 64]LogWorld: BeginTearingDown for /Game/Exercise06/UEDPIE_0_Exercise06
+[2025.12.08-00.52.20:011][ 64]LogWorld: UWorld::CleanupWorld for Exercise06, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-00.52.20:016][ 64]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.52.20:053][ 64]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.12.08-00.52.20:071][ 64]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.52.20:136][ 64]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-00.52.20:136][ 64]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 11
+[2025.12.08-00.52.20:136][ 64]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=11, StreamState=4
+[2025.12.08-00.52.20:144][ 64]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=11, StreamState=2
+[2025.12.08-00.52.20:163][ 64]LogUObjectHash: Compacting FUObjectHashTables data took   2.43ms
+[2025.12.08-00.52.20:297][ 65]LogPlayLevel: Display: Destroying online subsystem :Context_27
+[2025.12.08-00.54.10:251][763]LogUObjectHash: Compacting FUObjectHashTables data took   2.44ms
+[2025.12.08-00.54.15:246][998]LogUObjectHash: Compacting FUObjectHashTables data took   1.72ms
+[2025.12.08-00.54.16:413][998]LogSlate: Window 'Save Content' being destroyed
+[2025.12.08-00.54.16:446][998]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.08-00.54.16:624][998]LogUObjectHash: Compacting FUObjectHashTables data took   0.88ms
+[2025.12.08-00.54.16:657][998]LogSavePackage: Moving output files for package: /Game/Exercise06/Exercise06
+[2025.12.08-00.54.16:658][998]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise0620495553426B010A69A41C910AB64BD3.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/Exercise06.umap'
+[2025.12.08-00.54.16:672][998]LogFileHelpers: Saving map 'Exercise06' took 0.141
+[2025.12.08-00.54.16:673][998]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Exercise06/BP_Enum] ([2] browsable assets)...
+[2025.12.08-00.54.16:673][998]OBJ SavePackage: Finished generating thumbnails for package [/Game/Exercise06/BP_Enum]
+[2025.12.08-00.54.16:673][998]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Exercise06/BP_Enum" FILE="../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/BP_Enum.uasset" SILENT=true
+[2025.12.08-00.54.16:687][998]LogSavePackage: Moving output files for package: /Game/Exercise06/BP_Enum
+[2025.12.08-00.54.16:688][998]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/BP_EnumA126D943480C673C4BD6CE808EB944B5.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/BP_Enum.uasset'
+[2025.12.08-00.54.16:690][998]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Exercise06/EMeshType] ([1] browsable assets)...
+[2025.12.08-00.54.16:690][998]OBJ SavePackage: Finished generating thumbnails for package [/Game/Exercise06/EMeshType]
+[2025.12.08-00.54.16:690][998]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Exercise06/EMeshType" FILE="../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/EMeshType.uasset" SILENT=true
+[2025.12.08-00.54.16:693][998]LogSavePackage: Moving output files for package: /Game/Exercise06/EMeshType
+[2025.12.08-00.54.16:694][998]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/EMeshTypeF06A685B4865FBEFFD3B4D9A166BA042.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise06/EMeshType.uasset'
+[2025.12.08-00.54.16:714][998]LogFileHelpers: InternalPromptForCheckoutAndSave took 267.214 ms (total: 17.2 sec)
+[2025.12.08-00.54.16:795][998]LogContentValidation: Display: Starting to validate 3 assets
+[2025.12.08-00.54.16:795][998]LogContentValidation: Enabled validators:
+[2025.12.08-00.54.16:795][998]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.08-00.54.16:795][998]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.08-00.54.16:795][998]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.08-00.54.16:795][998]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.08-00.54.16:795][998]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.08-00.54.16:795][998]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.08-00.54.16:795][998]AssetCheck: /Game/Exercise06/Exercise06 Validating asset
+[2025.12.08-00.54.16:796][998]AssetCheck: /Game/Exercise06/BP_Enum Validating asset
+[2025.12.08-00.54.16:796][998]AssetCheck: /Game/Exercise06/EMeshType Validating asset
+[2025.12.08-00.54.19:758][ 70]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.12.08-00.54.19:767][ 70]LogPlayLevel: [PlayLevel] Compiling PROTO_BP_AnimBlueprint_0 before play...
+[2025.12.08-00.54.19:819][ 70]LogUObjectHash: Compacting FUObjectHashTables data took   4.57ms
+[2025.12.08-00.54.19:823][ 70]LogPlayLevel: PlayLevel: Blueprint regeneration took 55 ms (1 blueprints)
+[2025.12.08-00.54.19:823][ 70]LogPlayLevel: Display: Creating online subsystem for client :Context_28
+[2025.12.08-00.54.19:830][ 70]LogOnline: OSS: Created online subsystem instance for: :Context_28
+[2025.12.08-00.54.19:864][ 71]LogPlayLevel: Creating play world package: /Game/Exercise06/UEDPIE_0_Exercise06
+[2025.12.08-00.54.19:872][ 71]LogPlayLevel: PIE: StaticDuplicateObject took: (0.008155s)
+[2025.12.08-00.54.19:872][ 71]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Exercise06/Exercise06.Exercise06 to /Game/Exercise06/UEDPIE_0_Exercise06.Exercise06 (0.008242s)
+[2025.12.08-00.54.19:934][ 71]LogUObjectHash: Compacting FUObjectHashTables data took   2.02ms
+[2025.12.08-00.54.19:937][ 71]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise06
+[2025.12.08-00.54.19:941][ 71]LogPlayLevel: PIE: World Init took: (0.003791s)
+[2025.12.08-00.54.19:943][ 71]LogAudio: Display: Creating Audio Device:                 Id: 12, Scope: Unique, Realtime: True
+[2025.12.08-00.54.19:943][ 71]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.12.08-00.54.19:943][ 71]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.12.08-00.54.19:943][ 71]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.12.08-00.54.19:943][ 71]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.12.08-00.54.19:943][ 71]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.12.08-00.54.19:943][ 71]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.12.08-00.54.19:943][ 71]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.12.08-00.54.19:943][ 71]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.12.08-00.54.19:943][ 71]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.12.08-00.54.19:943][ 71]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.12.08-00.54.19:943][ 71]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.12.08-00.54.19:947][ 71]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.12.08-00.54.19:993][ 71]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2025.12.08-00.54.19:993][ 71]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.12.08-00.54.19:994][ 71]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.12.08-00.54.19:994][ 71]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.12.08-00.54.20:004][ 71]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=12
+[2025.12.08-00.54.20:005][ 71]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=12
+[2025.12.08-00.54.20:010][ 71]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=12
+[2025.12.08-00.54.20:010][ 71]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=12
+[2025.12.08-00.54.20:010][ 71]LogInit: FAudioDevice initialized with ID 12.
+[2025.12.08-00.54.20:010][ 71]LogAudio: Display: Audio Device (ID: 12) registered with world 'Exercise06'.
+[2025.12.08-00.54.20:010][ 71]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 12
+[2025.12.08-00.54.20:017][ 71]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.12.08-00.54.20:019][ 71]LogWorld: Bringing World /Game/Exercise06/UEDPIE_0_Exercise06.Exercise06 up for play (max tick rate 60) at 2025.12.07-19.54.20
+[2025.12.08-00.54.20:020][ 71]LogWorld: Bringing up level for play took: 0.001941
+[2025.12.08-00.54.20:031][ 71]PIE: Server logged in
+[2025.12.08-00.54.20:037][ 71]PIE: Play in editor total start time 0.271 seconds.
+[2025.12.08-00.54.20:381][ 72]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.08-00.54.28:876][291]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-00.54.28:876][291]LogWorld: BeginTearingDown for /Game/Exercise06/UEDPIE_0_Exercise06
+[2025.12.08-00.54.28:876][291]LogWorld: UWorld::CleanupWorld for Exercise06, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-00.54.28:877][291]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.54.28:909][291]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.12.08-00.54.28:924][291]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.54.28:978][291]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-00.54.28:979][291]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 12
+[2025.12.08-00.54.28:979][291]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=12, StreamState=4
+[2025.12.08-00.54.28:983][291]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=12, StreamState=2
+[2025.12.08-00.54.28:995][291]LogUObjectHash: Compacting FUObjectHashTables data took   1.94ms
+[2025.12.08-00.54.29:089][292]LogPlayLevel: Display: Destroying online subsystem :Context_28
