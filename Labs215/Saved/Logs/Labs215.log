@@ -4428,3 +4428,395 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2025.12.08-00.54.28:983][291]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=12, StreamState=2
 [2025.12.08-00.54.28:995][291]LogUObjectHash: Compacting FUObjectHashTables data took   1.94ms
 [2025.12.08-00.54.29:089][292]LogPlayLevel: Display: Destroying online subsystem :Context_28
+[2025.12.08-00.54.59:192][427]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 18601.837891
+[2025.12.08-00.55.00:193][429]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.08-00.55.00:194][429]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 18602.505859, Update Interval: 320.140381
+[2025.12.08-00.55.09:589][596]LogContentBrowser: Deferred new asset folder creation: NewFolder
+[2025.12.08-00.55.09:626][596]LogContentBrowser: Creating deferred item: NewFolder
+[2025.12.08-00.55.09:658][597]LogContentBrowser: Renaming the item being created (Deferred Item: NewFolder).
+[2025.12.08-00.55.13:685][704]LogContentBrowser: Attempting asset rename: NewFolder -> Exercise07
+[2025.12.08-00.55.13:691][704]LogContentBrowser: End creating deferred item NewFolder
+[2025.12.08-00.55.22:645][916]Cmd: MAP LOAD FILE="../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/ThirdPerson/Lvl_ThirdPerson.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2025.12.08-00.55.22:726][916]LogWorld: UWorld::CleanupWorld for World_14, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-00.55.22:726][916]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.55.22:834][916]LogWorld: UWorld::CleanupWorld for Exercise06, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-00.55.22:834][916]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.55.22:891][916]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.12.08-00.55.22:904][916]LogUObjectHash: Compacting FUObjectHashTables data took   2.10ms
+[2025.12.08-00.55.22:912][916]LogStreaming: Display: FlushAsyncLoading(1978): 1 QueuedPackages, 0 AsyncPackages
+[2025.12.08-00.55.22:933][916]LogAudio: Display: Audio Device (ID: 1) registered with world 'Lvl_ThirdPerson'.
+[2025.12.08-00.55.22:933][916]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_ThirdPerson
+[2025.12.08-00.55.22:941][916]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_ThirdPerson)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2025.12.08-00.55.22:942][916]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.08-00.55.22:942][916]LogWorldPartition: UWorldPartition::Initialize : World = /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson, World Type = Editor, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.08-00.55.23:046][916]LogWorldPartition: Display: WorldPartition initialize took 105.464 ms (total: 1.16 sec)
+[2025.12.08-00.55.23:192][916]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.12.08-00.55.23:252][916]LogUObjectHash: Compacting FUObjectHashTables data took   1.91ms
+[2025.12.08-00.55.23:264][916]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.12.08-00.55.23:277][916]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 13.376ms to complete.
+[2025.12.08-00.55.23:526][916]LogUObjectHash: Compacting FUObjectHashTables data took   1.65ms
+[2025.12.08-00.55.23:586][918]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.08-00.55.44:349][235]LogSlate: Window 'Save Level As' being destroyed
+[2025.12.08-00.55.44:543][235]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise07LVL
+[2025.12.08-00.55.44:544][235]LogWorldPartition: ULevel::OnLevelLoaded(Exercise07LVL)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2025.12.08-00.55.44:544][235]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.08-00.55.44:544][235]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Exercise07/Exercise07LVL.Exercise07LVL, World Type = Inactive, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.08-00.55.44:545][235]LogWorldPartition: Display: WorldPartition initialize took 1.185 ms (total: 1.17 sec)
+[2025.12.08-00.55.44:606][235]LogUObjectHash: Compacting FUObjectHashTables data took   1.64ms
+[2025.12.08-00.55.44:619][235]LogSavePackage: Moving output files for package: /Game/Exercise07/Exercise07LVL
+[2025.12.08-00.55.44:619][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise07LVL5F88B1D14870F8C406CFAFA56F400829.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise07/Exercise07LVL.umap'
+[2025.12.08-00.55.44:622][235]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.08-00.55.44:625][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/8/NG/DGK4CNOMC4XW5BVC5LKTND
+[2025.12.08-00.55.44:625][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/DGK4CNOMC4XW5BVC5LKTND3F6A325D44113E45286A629A51714EAA.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/8/NG/DGK4CNOMC4XW5BVC5LKTND.uasset'
+[2025.12.08-00.55.44:629][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/E/6B/MNWRZRCPAO64EV1QFZZXBM
+[2025.12.08-00.55.44:629][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/MNWRZRCPAO64EV1QFZZXBMC1CB6AEC4FE39DF6C4BEFAAE83A5F5A8.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/E/6B/MNWRZRCPAO64EV1QFZZXBM.uasset'
+[2025.12.08-00.55.44:635][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/8/7D/EX7KCYK06KWQN3LSCGDZVU
+[2025.12.08-00.55.44:635][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/EX7KCYK06KWQN3LSCGDZVU73C58B2A43EDFA871AACF380DE13CD0E.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/8/7D/EX7KCYK06KWQN3LSCGDZVU.uasset'
+[2025.12.08-00.55.44:641][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/7/GC/R5YK2NK48S2GZCBVKS7UCK
+[2025.12.08-00.55.44:642][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/R5YK2NK48S2GZCBVKS7UCKE04C99E740F2FCDE96C4F094E94C2D16.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/7/GC/R5YK2NK48S2GZCBVKS7UCK.uasset'
+[2025.12.08-00.55.44:650][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/B/63/S4HRO3M3M8793ZWDNJK66U
+[2025.12.08-00.55.44:650][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/S4HRO3M3M8793ZWDNJK66U0AC02AAE4B0A6FBD3E7824BEF3D3D3CF.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/B/63/S4HRO3M3M8793ZWDNJK66U.uasset'
+[2025.12.08-00.55.44:660][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/A/E4/O1QDJQRSJIWBHHIGXEJ5XE
+[2025.12.08-00.55.44:661][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/O1QDJQRSJIWBHHIGXEJ5XE37B4763F402F6577A59846A25D625A50.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/A/E4/O1QDJQRSJIWBHHIGXEJ5XE.uasset'
+[2025.12.08-00.55.44:669][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/0/2R/MP6VPN5X18KDGM4WV4CL9W
+[2025.12.08-00.55.44:669][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/MP6VPN5X18KDGM4WV4CL9WFAAFF0FA42F4B49118A7BE8CDBCA7B12.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/0/2R/MP6VPN5X18KDGM4WV4CL9W.uasset'
+[2025.12.08-00.55.44:681][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/C/9D/9CZT7NGVD7FE4ZOR3LZLWB
+[2025.12.08-00.55.44:681][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/9CZT7NGVD7FE4ZOR3LZLWB4D60DAAE45EA2F12189AAD8BA6645C05.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/C/9D/9CZT7NGVD7FE4ZOR3LZLWB.uasset'
+[2025.12.08-00.55.44:689][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/B/12/57U84S9D3PF2D95BUSSFBK
+[2025.12.08-00.55.44:689][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/57U84S9D3PF2D95BUSSFBK7A7E59C7407F82A57DEA618DC4ECA479.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/B/12/57U84S9D3PF2D95BUSSFBK.uasset'
+[2025.12.08-00.55.44:697][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/8/Z1/0T3YZ8AKJIUKDQ27XE3MBC
+[2025.12.08-00.55.44:697][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/0T3YZ8AKJIUKDQ27XE3MBC943D02684AAA56DF64C4A19505E122F6.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/8/Z1/0T3YZ8AKJIUKDQ27XE3MBC.uasset'
+[2025.12.08-00.55.44:706][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/2/VQ/O1WNHNQJVQGV6WIJMAAE90
+[2025.12.08-00.55.44:706][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/O1WNHNQJVQGV6WIJMAAE9075C458944B61280E0161D29A7B9C1DCC.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/2/VQ/O1WNHNQJVQGV6WIJMAAE90.uasset'
+[2025.12.08-00.55.44:713][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/B/CL/2JJYV9V46VJJK56OCOCWJ7
+[2025.12.08-00.55.44:713][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/2JJYV9V46VJJK56OCOCWJ753F044CE436D1FFDA0083CB604E7D7A6.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/B/CL/2JJYV9V46VJJK56OCOCWJ7.uasset'
+[2025.12.08-00.55.44:721][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/2/TE/LJVWK7UGMNJF5OPF2EA42F
+[2025.12.08-00.55.44:721][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/LJVWK7UGMNJF5OPF2EA42F8A8E92624A14C20122FAD4AE679D728D.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/2/TE/LJVWK7UGMNJF5OPF2EA42F.uasset'
+[2025.12.08-00.55.44:727][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/E/JO/T5WSF16XRZZ2Y3WC32UHDZ
+[2025.12.08-00.55.44:727][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/T5WSF16XRZZ2Y3WC32UHDZ2EF469DF4262977C756E7C863517CDCA.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/E/JO/T5WSF16XRZZ2Y3WC32UHDZ.uasset'
+[2025.12.08-00.55.44:733][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/1/VA/0M1IA12EKL6YRV8CH0HKUR
+[2025.12.08-00.55.44:733][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/0M1IA12EKL6YRV8CH0HKURB8AD83DF41C3C62080D69EB62657458A.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/1/VA/0M1IA12EKL6YRV8CH0HKUR.uasset'
+[2025.12.08-00.55.44:740][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/6/1Y/FCJ8MUV3KU6LL9SKLVVQBM
+[2025.12.08-00.55.44:740][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/FCJ8MUV3KU6LL9SKLVVQBME1094CDA46F29D23496E6899BA494D3E.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/6/1Y/FCJ8MUV3KU6LL9SKLVVQBM.uasset'
+[2025.12.08-00.55.44:749][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/B/DJ/VF52JN1YWREH8EU0OHHZUL
+[2025.12.08-00.55.44:750][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/VF52JN1YWREH8EU0OHHZUL2806F80C4179A15A1B88BBB89F7DE432.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/B/DJ/VF52JN1YWREH8EU0OHHZUL.uasset'
+[2025.12.08-00.55.44:756][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/9/EJ/935RONFLAZXJ8CUWBOK9NY
+[2025.12.08-00.55.44:756][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/935RONFLAZXJ8CUWBOK9NY2B86B60D4B3ADF97692804986821353B.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/9/EJ/935RONFLAZXJ8CUWBOK9NY.uasset'
+[2025.12.08-00.55.44:763][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/7/YF/QZ3QOQHUXZLN2MC0A3KCQ6
+[2025.12.08-00.55.44:763][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/QZ3QOQHUXZLN2MC0A3KCQ6B952FE6B40EB1B8341AE9F9FF344036E.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/7/YF/QZ3QOQHUXZLN2MC0A3KCQ6.uasset'
+[2025.12.08-00.55.44:773][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/1/RE/HR15F0K0ECAUX6BH9TYCB9
+[2025.12.08-00.55.44:773][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/HR15F0K0ECAUX6BH9TYCB9D34C92654F4A7373D2B97EAB0A8E8CC0.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/1/RE/HR15F0K0ECAUX6BH9TYCB9.uasset'
+[2025.12.08-00.55.44:780][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/1/2S/R95610GJ3T6BHXXBJ7J2G8
+[2025.12.08-00.55.44:780][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/R95610GJ3T6BHXXBJ7J2G8D00E694A49037D8B11881DBAD5DF79DA.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/1/2S/R95610GJ3T6BHXXBJ7J2G8.uasset'
+[2025.12.08-00.55.44:786][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/8/HS/2Z5GH5J1RARB2HME41KFWL
+[2025.12.08-00.55.44:786][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/2Z5GH5J1RARB2HME41KFWL34A56BB84C40F49A10B6759C66E7DD19.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/8/HS/2Z5GH5J1RARB2HME41KFWL.uasset'
+[2025.12.08-00.55.44:794][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/E/RO/HYA83R4PKK84EIFXBA6UI9
+[2025.12.08-00.55.44:794][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/HYA83R4PKK84EIFXBA6UI94FAC657246A7C523BF9B52802EA4F3D9.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/E/RO/HYA83R4PKK84EIFXBA6UI9.uasset'
+[2025.12.08-00.55.44:802][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/1/16/EJNP9K16FPVD0SRT5R3J8L
+[2025.12.08-00.55.44:802][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/EJNP9K16FPVD0SRT5R3J8L8C06FAFA421B80A139CF4382F475C3E2.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/1/16/EJNP9K16FPVD0SRT5R3J8L.uasset'
+[2025.12.08-00.55.44:809][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/8/JC/LPGSFKTID8BASUK7QY5U58
+[2025.12.08-00.55.44:810][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/LPGSFKTID8BASUK7QY5U580DAEEE5B4C970BF2BC6C5FB2CAC93524.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/8/JC/LPGSFKTID8BASUK7QY5U58.uasset'
+[2025.12.08-00.55.44:817][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/D/HA/GJDASL4FQXTYPXM2CRX0DL
+[2025.12.08-00.55.44:817][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/GJDASL4FQXTYPXM2CRX0DL0D0D60A6487AD2EED198C990591CB86A.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/D/HA/GJDASL4FQXTYPXM2CRX0DL.uasset'
+[2025.12.08-00.55.44:826][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/9/6W/XVVHYRA3UVT65IF3WEBL6E
+[2025.12.08-00.55.44:826][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/XVVHYRA3UVT65IF3WEBL6E375A9DA64B94E9E9BC7FBD8C3B7C3725.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/9/6W/XVVHYRA3UVT65IF3WEBL6E.uasset'
+[2025.12.08-00.55.44:833][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/B/PS/Q9GJAC8B14YH1GOEHDYLXO
+[2025.12.08-00.55.44:833][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Q9GJAC8B14YH1GOEHDYLXOBF4941274CC851755A8C0BA7B967897F.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/B/PS/Q9GJAC8B14YH1GOEHDYLXO.uasset'
+[2025.12.08-00.55.44:841][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/4/XP/STPUAQ5950DDWYUG3TFK72
+[2025.12.08-00.55.44:841][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/STPUAQ5950DDWYUG3TFK727DDB00BA4F5DEEF4D42EFC895224DDF8.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/4/XP/STPUAQ5950DDWYUG3TFK72.uasset'
+[2025.12.08-00.55.44:850][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/0/MW/QZC9AG9FQBTBQ3NKSB5TS3
+[2025.12.08-00.55.44:850][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/QZC9AG9FQBTBQ3NKSB5TS3F4CCF05A47A5BF74F30523BD0D3088FC.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/0/MW/QZC9AG9FQBTBQ3NKSB5TS3.uasset'
+[2025.12.08-00.55.44:858][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/4/9J/EGB5VDWKB2ECF2T1I68Q8T
+[2025.12.08-00.55.44:859][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/EGB5VDWKB2ECF2T1I68Q8T858F73854021A4F947816E9C38E9713F.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/4/9J/EGB5VDWKB2ECF2T1I68Q8T.uasset'
+[2025.12.08-00.55.44:866][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/4/4N/TU7FZGVN8UQ491VFI3TTGB
+[2025.12.08-00.55.44:866][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/TU7FZGVN8UQ491VFI3TTGB8DC3D3EB4A694077B2637AA9C26FBD7E.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/4/4N/TU7FZGVN8UQ491VFI3TTGB.uasset'
+[2025.12.08-00.55.44:873][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/E/5S/FPZA66RT3ENSSO3QQP7N0I
+[2025.12.08-00.55.44:873][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/FPZA66RT3ENSSO3QQP7N0I0645385443AA498A667E1BA64662A09D.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/E/5S/FPZA66RT3ENSSO3QQP7N0I.uasset'
+[2025.12.08-00.55.44:885][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/3/OK/DY54UZYRWYBKP3IWBI1HKH
+[2025.12.08-00.55.44:885][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/DY54UZYRWYBKP3IWBI1HKH9DC4B59C471D97B3B8355F97B525E7A8.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/3/OK/DY54UZYRWYBKP3IWBI1HKH.uasset'
+[2025.12.08-00.55.44:893][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/A/DO/0HD8WS9NRJF8TTFSE3H48X
+[2025.12.08-00.55.44:893][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/0HD8WS9NRJF8TTFSE3H48X55717B244F66691F1151C9AB38F776B9.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/A/DO/0HD8WS9NRJF8TTFSE3H48X.uasset'
+[2025.12.08-00.55.44:900][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/2/0K/1IZ8N34WMSU2GJWWRICQ59
+[2025.12.08-00.55.44:900][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/1IZ8N34WMSU2GJWWRICQ598B346A2645F1E5B2F1C22F8C3DFF58AD.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/2/0K/1IZ8N34WMSU2GJWWRICQ59.uasset'
+[2025.12.08-00.55.44:906][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/3/NW/P565UMC7Q34VHD91FSFO5Z
+[2025.12.08-00.55.44:906][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/P565UMC7Q34VHD91FSFO5Z6487203B4954D7525199D2BF955AB577.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/3/NW/P565UMC7Q34VHD91FSFO5Z.uasset'
+[2025.12.08-00.55.44:914][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/2/OB/TI52CLLV4P1EZEFL1NL3SE
+[2025.12.08-00.55.44:914][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/TI52CLLV4P1EZEFL1NL3SE3876C49C4A4AF9DFF855B4B5368E3621.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/2/OB/TI52CLLV4P1EZEFL1NL3SE.uasset'
+[2025.12.08-00.55.44:923][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/5/4A/BJ3BFH0021K2NAY99X2IJB
+[2025.12.08-00.55.44:924][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/BJ3BFH0021K2NAY99X2IJB6365DC9146B2E6646F970A929B4E303A.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/5/4A/BJ3BFH0021K2NAY99X2IJB.uasset'
+[2025.12.08-00.55.44:932][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/9/HF/ZOKFMD2O0KN4MY127WTEDJ
+[2025.12.08-00.55.44:932][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/ZOKFMD2O0KN4MY127WTEDJ0795D436483F434AE4F673959BB6E985.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/9/HF/ZOKFMD2O0KN4MY127WTEDJ.uasset'
+[2025.12.08-00.55.44:939][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/E/41/N9GFGA7KQVVBPWDN7EYE7H
+[2025.12.08-00.55.44:939][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/N9GFGA7KQVVBPWDN7EYE7HD1DE02754C76B0E4A3AD79BB61A56D5C.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/E/41/N9GFGA7KQVVBPWDN7EYE7H.uasset'
+[2025.12.08-00.55.44:946][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/C/ON/HOI4L8M04WK3XG6CWGSVJO
+[2025.12.08-00.55.44:946][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/HOI4L8M04WK3XG6CWGSVJO7A10771B445816667D841CAACDB69DCF.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/C/ON/HOI4L8M04WK3XG6CWGSVJO.uasset'
+[2025.12.08-00.55.44:954][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/8/WH/L2DHKKP7YY21ZI4JCCX8ZS
+[2025.12.08-00.55.44:954][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/L2DHKKP7YY21ZI4JCCX8ZS78504CE14E6F63ADF2F60AA54F7259D6.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/8/WH/L2DHKKP7YY21ZI4JCCX8ZS.uasset'
+[2025.12.08-00.55.44:963][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/B/8M/ZNT5QO5L4MC8DYJC7HP4DQ
+[2025.12.08-00.55.44:964][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/ZNT5QO5L4MC8DYJC7HP4DQ5060D6344D753B6B9BFDB7AA21D28366.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/B/8M/ZNT5QO5L4MC8DYJC7HP4DQ.uasset'
+[2025.12.08-00.55.44:973][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/E/T2/FJGPKFKVS4AH4T54U0UBRB
+[2025.12.08-00.55.44:973][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/FJGPKFKVS4AH4T54U0UBRBFFFDC0424975AFA5C7C8AFA2DEE57FC7.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/E/T2/FJGPKFKVS4AH4T54U0UBRB.uasset'
+[2025.12.08-00.55.44:981][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/6/73/1Y7LK72GJ2ZYQ5K88M83P3
+[2025.12.08-00.55.44:981][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/1Y7LK72GJ2ZYQ5K88M83P3ADA9334846ED0BAA16A1559111023DA2.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/6/73/1Y7LK72GJ2ZYQ5K88M83P3.uasset'
+[2025.12.08-00.55.44:987][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/6/CU/P4ZEDRSMJHM3D1TCBDXRNP
+[2025.12.08-00.55.44:988][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/P4ZEDRSMJHM3D1TCBDXRNPDBF611D5451F8497F5F177A2D7041866.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/6/CU/P4ZEDRSMJHM3D1TCBDXRNP.uasset'
+[2025.12.08-00.55.44:994][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/3/FR/FMCUAT50P9VSR600SIPAZJ
+[2025.12.08-00.55.44:994][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/FMCUAT50P9VSR600SIPAZJB078CAEA443BC1351CE65EA193FC9F47.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/3/FR/FMCUAT50P9VSR600SIPAZJ.uasset'
+[2025.12.08-00.55.45:005][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/E/KK/0YQDVZGIRBZ67D7QS90XS4
+[2025.12.08-00.55.45:005][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/0YQDVZGIRBZ67D7QS90XS4B5C6B4574634645FA2263D8CCEE09E92.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/E/KK/0YQDVZGIRBZ67D7QS90XS4.uasset'
+[2025.12.08-00.55.45:013][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/C/L1/059JN304GTN2LDRVOC4PS4
+[2025.12.08-00.55.45:013][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/059JN304GTN2LDRVOC4PS42164A91C47CC1AB4829527A69A8435B2.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/C/L1/059JN304GTN2LDRVOC4PS4.uasset'
+[2025.12.08-00.55.45:022][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/8/NC/DA3SBGCQ8HF2D6EFGQL3DW
+[2025.12.08-00.55.45:022][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/DA3SBGCQ8HF2D6EFGQL3DW7157D2B5487AD6D1497F468EA44DD1C6.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/8/NC/DA3SBGCQ8HF2D6EFGQL3DW.uasset'
+[2025.12.08-00.55.45:030][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/9/KX/IS5PLSMLZJ81PB7YTCNLF9
+[2025.12.08-00.55.45:030][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/IS5PLSMLZJ81PB7YTCNLF917D7C6AA4BFA5E2FC53FE78D09DCEABC.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/9/KX/IS5PLSMLZJ81PB7YTCNLF9.uasset'
+[2025.12.08-00.55.45:038][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/9/73/5MIPXU5UI5MX91OHDP7PJP
+[2025.12.08-00.55.45:038][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/5MIPXU5UI5MX91OHDP7PJPE8D5564F410804EF46EC9CA904B34B43.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/9/73/5MIPXU5UI5MX91OHDP7PJP.uasset'
+[2025.12.08-00.55.45:046][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/A/G6/HARKEVTFUA9KGVZ8QDXNPS
+[2025.12.08-00.55.45:046][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/HARKEVTFUA9KGVZ8QDXNPS6EA186734936B322DC7BB7A2FB7622F6.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/A/G6/HARKEVTFUA9KGVZ8QDXNPS.uasset'
+[2025.12.08-00.55.45:054][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/9/OX/HJ97DMVTMZQU3J9787AIFY
+[2025.12.08-00.55.45:054][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/HJ97DMVTMZQU3J9787AIFYB18B9E9844829AD2BA2FD5B19F15AC20.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/9/OX/HJ97DMVTMZQU3J9787AIFY.uasset'
+[2025.12.08-00.55.45:061][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/0/GK/ORQ42GK7IPSRIHG8MTLDNM
+[2025.12.08-00.55.45:061][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/ORQ42GK7IPSRIHG8MTLDNM36AD476441F61318AF934CBC29C29C6C.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/0/GK/ORQ42GK7IPSRIHG8MTLDNM.uasset'
+[2025.12.08-00.55.45:071][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/F/31/XAUSELSS6LJXNJCNN9KA8Z
+[2025.12.08-00.55.45:071][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/XAUSELSS6LJXNJCNN9KA8Z700051E148219532A94827803B03691C.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/F/31/XAUSELSS6LJXNJCNN9KA8Z.uasset'
+[2025.12.08-00.55.45:082][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/A/JI/8LZLVSWQ9NHGFME7DOU1KQ
+[2025.12.08-00.55.45:082][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/8LZLVSWQ9NHGFME7DOU1KQ8D67054F4C86ADCA33DCF2B7A1FB5C4F.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/A/JI/8LZLVSWQ9NHGFME7DOU1KQ.uasset'
+[2025.12.08-00.55.45:089][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/E/VB/Z1EQXJCYFK87UB5R9VENFU
+[2025.12.08-00.55.45:090][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Z1EQXJCYFK87UB5R9VENFU9BC69C3B434761169C28BC9675CC8D7E.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/E/VB/Z1EQXJCYFK87UB5R9VENFU.uasset'
+[2025.12.08-00.55.45:098][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/6/1I/3Z2HOYKT34LPVD9H5HQY4M
+[2025.12.08-00.55.45:098][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/3Z2HOYKT34LPVD9H5HQY4M29FE6B4C446DC41060BB3A931FCF94C1.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/6/1I/3Z2HOYKT34LPVD9H5HQY4M.uasset'
+[2025.12.08-00.55.45:106][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/C/83/CZSO00URJTS0HCO10P6VN9
+[2025.12.08-00.55.45:106][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/CZSO00URJTS0HCO10P6VN950E79D9448ADC771E480978E8B03112D.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/C/83/CZSO00URJTS0HCO10P6VN9.uasset'
+[2025.12.08-00.55.45:115][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/4/LH/4QVCINYEPTBDPEL7MB7JEO
+[2025.12.08-00.55.45:115][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/4QVCINYEPTBDPEL7MB7JEOEE3E9F4B4B4BAB4B2185109CB62B08D1.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/4/LH/4QVCINYEPTBDPEL7MB7JEO.uasset'
+[2025.12.08-00.55.45:122][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/9/ZP/0NLL2ZHTM3VI7GY0XNYNBF
+[2025.12.08-00.55.45:122][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/0NLL2ZHTM3VI7GY0XNYNBFF8DBF93D43C3A074244FEE9236502CFA.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/9/ZP/0NLL2ZHTM3VI7GY0XNYNBF.uasset'
+[2025.12.08-00.55.45:130][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/3/E3/9WT275QYMNQDZ8GAC2CNC8
+[2025.12.08-00.55.45:130][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/9WT275QYMNQDZ8GAC2CNC87B2BCD234F6B261127A003BC129A7F66.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/3/E3/9WT275QYMNQDZ8GAC2CNC8.uasset'
+[2025.12.08-00.55.45:143][235]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/8/3K/BOHLXTEVF1OPBHPGR6IF8E
+[2025.12.08-00.55.45:143][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/BOHLXTEVF1OPBHPGR6IF8EBC14887E40EE8F3E703A8982BDA64433.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/8/3K/BOHLXTEVF1OPBHPGR6IF8E.uasset'
+[2025.12.08-00.55.45:151][235]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/Exercise07/Exercise07LVL/3/A0/5B0MTFM1I6FQ27AU79NO21
+[2025.12.08-00.55.45:151][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/5B0MTFM1I6FQ27AU79NO219F9127E94B27464A390F369E53A49CEF.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalObjects__/Exercise07/Exercise07LVL/3/A0/5B0MTFM1I6FQ27AU79NO21.uasset'
+[2025.12.08-00.55.45:158][235]LogSavePackage: Moving output files for package: /Game/__ExternalObjects__/Exercise07/Exercise07LVL/3/PD/GNT5SNP8ZR2S648HRD72DO
+[2025.12.08-00.55.45:158][235]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/GNT5SNP8ZR2S648HRD72DO3D10B469487C1EBEAC460698D8579B28.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalObjects__/Exercise07/Exercise07LVL/3/PD/GNT5SNP8ZR2S648HRD72DO.uasset'
+[2025.12.08-00.55.45:169][235]LogFileHelpers: InternalPromptForCheckoutAndSave took 547.848 ms (total: 17.7 sec)
+[2025.12.08-00.55.45:221][235]LogFileHelpers: Saving map 'Exercise07LVL' took 0.846
+[2025.12.08-00.55.45:222][235]Cmd: MAP LOAD FILE="../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise07/Exercise07LVL.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=4
+[2025.12.08-00.55.45:255][235]LogWorld: UWorld::CleanupWorld for Lvl_ThirdPerson, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-00.55.45:255][235]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.55.45:255][235]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/ThirdPerson/Lvl_ThirdPerson.Lvl_ThirdPerson
+[2025.12.08-00.55.45:316][235]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2025.12.08-00.55.45:328][235]LogUObjectHash: Compacting FUObjectHashTables data took   2.28ms
+[2025.12.08-00.55.45:333][235]LogWorld: UWorld::CleanupWorld for Exercise07LVL, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-00.55.45:333][235]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.55.45:333][235]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Exercise07/Exercise07LVL.Exercise07LVL
+[2025.12.08-00.55.45:386][235]LogUObjectHash: Compacting FUObjectHashTables data took   1.68ms
+[2025.12.08-00.55.45:448][235]LogUObjectHash: Compacting FUObjectHashTables data took   2.43ms
+[2025.12.08-00.55.45:450][235]LogStreaming: Display: FlushAsyncLoading(2045): 1 QueuedPackages, 0 AsyncPackages
+[2025.12.08-00.55.45:455][235]LogAudio: Display: Audio Device (ID: 1) registered with world 'Exercise07LVL'.
+[2025.12.08-00.55.45:455][235]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise07LVL
+[2025.12.08-00.55.45:459][235]LogWorldPartition: ULevel::OnLevelLoaded(Exercise07LVL)(bIsOwningWorldGameWorld=0, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=1, InitializeForGame=0)
+[2025.12.08-00.55.45:459][235]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.08-00.55.45:459][235]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Exercise07/Exercise07LVL.Exercise07LVL, World Type = Editor, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 1, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.08-00.55.45:498][235]LogWorldPartition: Display: WorldPartition initialize took 38.639 ms (total: 1.20 sec)
+[2025.12.08-00.55.45:573][235]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2025.12.08-00.55.45:644][235]LogUObjectHash: Compacting FUObjectHashTables data took   1.73ms
+[2025.12.08-00.55.45:656][235]Cmd: MAP CHECKDEP NOCLEARLOG
+[2025.12.08-00.55.45:657][235]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 1.09ms to complete.
+[2025.12.08-00.55.45:813][235]LogContentValidation: Display: Starting to validate 68 assets
+[2025.12.08-00.55.45:813][235]LogContentValidation: Enabled validators:
+[2025.12.08-00.55.45:813][235]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.08-00.55.45:813][235]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.08-00.55.45:813][235]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.08-00.55.45:813][235]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.08-00.55.45:813][235]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.08-00.55.45:813][235]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.08-00.55.45:818][235]AssetCheck: /Game/Exercise07/Exercise07LVL Validating asset
+[2025.12.08-00.55.45:876][235]LogAutomationController: Ignoring very large delta of 11.52 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2025.12.08-00.55.45:881][235]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/SourceControl/UncontrolledChangelists.json
+[2025.12.08-00.55.46:454][236]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.08-00.55.57:402][330]LogAssetEditorSubsystem: Opening Asset editor for LevelScriptBlueprint /Game/Exercise07/Exercise07LVL.Exercise07LVL:PersistentLevel.Exercise07LVL
+[2025.12.08-00.55.57:402][330]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_17
+[2025.12.08-00.56.00:599][425]LogWorld: UWorld::CleanupWorld for World_15, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-00.56.00:599][425]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.56.00:766][425]LogUObjectHash: Compacting FUObjectHashTables data took   2.45ms
+[2025.12.08-00.58.10:133][577]LogUObjectHash: Compacting FUObjectHashTables data took   2.00ms
+[2025.12.08-00.58.12:456][705]LogUObjectHash: Compacting FUObjectHashTables data took   2.08ms
+[2025.12.08-00.58.13:994][705]LogSlate: Window 'Save Content' being destroyed
+[2025.12.08-00.58.14:019][705]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.08-00.58.14:210][705]LogUObjectHash: Compacting FUObjectHashTables data took   0.87ms
+[2025.12.08-00.58.14:230][705]LogSavePackage: Moving output files for package: /Game/Exercise07/Exercise07LVL
+[2025.12.08-00.58.14:231][705]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise07LVLF2000A254FCC8915B61BD9AA47E5CC66.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise07/Exercise07LVL.umap'
+[2025.12.08-00.58.14:244][705]LogFileHelpers: All files are already saved.
+[2025.12.08-00.58.14:246][705]LogFileHelpers: Saving map 'Exercise07LVL' took 0.108
+[2025.12.08-00.58.14:272][705]LogFileHelpers: InternalPromptForCheckoutAndSave took 249.176 ms (total: 18.0 sec)
+[2025.12.08-00.58.14:348][705]LogContentValidation: Display: Starting to validate 1 assets
+[2025.12.08-00.58.14:348][705]LogContentValidation: Enabled validators:
+[2025.12.08-00.58.14:348][705]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.08-00.58.14:348][705]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.08-00.58.14:348][705]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.08-00.58.14:348][705]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.08-00.58.14:348][705]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.08-00.58.14:348][705]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.08-00.58.14:348][705]AssetCheck: /Game/Exercise07/Exercise07LVL Validating asset
+[2025.12.08-00.58.16:553][765]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.12.08-00.58.16:570][765]LogContentBundle: [Exercise07LVL(Editor)] Generating Streaming for 0 Content Bundles.
+[2025.12.08-00.58.16:570][765]LogWorldPartition: Display: GenerateStreaming for 'Exercise07LVL' started...
+[2025.12.08-00.58.16:575][765]LogWorldPartition: Display: GenerateStreaming for 'Exercise07LVL' took 6.233 ms (total: 24.152 ms)
+[2025.12.08-00.58.16:576][765]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.12.08-00.58.16:576][765]LogPlayLevel: Display: Creating online subsystem for client :Context_30
+[2025.12.08-00.58.16:582][765]LogOnline: OSS: Created online subsystem instance for: :Context_30
+[2025.12.08-00.58.16:608][766]LogPlayLevel: Creating play world package: /Game/Exercise07/UEDPIE_0_Exercise07LVL
+[2025.12.08-00.58.16:622][766]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2025.12.08-00.58.16:625][766]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.624 ms (total: 17.421 ms)
+[2025.12.08-00.58.16:625][766]LogPlayLevel: PIE: StaticDuplicateObject took: (0.018050s)
+[2025.12.08-00.58.16:625][766]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Exercise07/Exercise07LVL.Exercise07LVL to /Game/Exercise07/UEDPIE_0_Exercise07LVL.Exercise07LVL (0.018210s)
+[2025.12.08-00.58.16:679][766]LogUObjectHash: Compacting FUObjectHashTables data took   2.58ms
+[2025.12.08-00.58.16:682][766]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise07LVL
+[2025.12.08-00.58.16:687][766]LogWorldPartition: ULevel::OnLevelLoaded(Exercise07LVL)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.12.08-00.58.16:687][766]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.08-00.58.16:687][766]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Exercise07/UEDPIE_0_Exercise07LVL.Exercise07LVL, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.08-00.58.16:687][766]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.12.08-00.58.16:693][766]LogWorldPartition: Display: WorldPartition initialize took 6.197 ms (total: 1.21 sec)
+[2025.12.08-00.58.16:693][766]LogPlayLevel: PIE: World Init took: (0.011728s)
+[2025.12.08-00.58.16:695][766]LogAudio: Display: Creating Audio Device:                 Id: 13, Scope: Unique, Realtime: True
+[2025.12.08-00.58.16:695][766]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.12.08-00.58.16:696][766]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.12.08-00.58.16:696][766]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.12.08-00.58.16:696][766]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.12.08-00.58.16:696][766]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.12.08-00.58.16:696][766]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.12.08-00.58.16:696][766]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.12.08-00.58.16:696][766]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.12.08-00.58.16:696][766]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.12.08-00.58.16:696][766]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.12.08-00.58.16:696][766]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.12.08-00.58.16:700][766]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.12.08-00.58.16:734][766]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2025.12.08-00.58.16:741][766]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.12.08-00.58.16:741][766]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.12.08-00.58.16:741][766]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.12.08-00.58.16:751][766]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=13
+[2025.12.08-00.58.16:751][766]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=13
+[2025.12.08-00.58.16:753][766]LogInit: FAudioDevice initialized with ID 13.
+[2025.12.08-00.58.16:754][766]LogAudio: Display: Audio Device (ID: 13) registered with world 'Exercise07LVL'.
+[2025.12.08-00.58.16:754][766]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 13
+[2025.12.08-00.58.16:754][766]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=13
+[2025.12.08-00.58.16:754][766]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=13
+[2025.12.08-00.58.16:760][766]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.12.08-00.58.16:766][766]LogWorld: Bringing World /Game/Exercise07/UEDPIE_0_Exercise07LVL.Exercise07LVL up for play (max tick rate 60) at 2025.12.07-19.58.16
+[2025.12.08-00.58.16:768][766]LogWorld: Bringing up level for play took: 0.006559
+[2025.12.08-00.58.16:779][766]PIE: Server logged in
+[2025.12.08-00.58.16:782][766]PIE: Play in editor total start time 0.219 seconds.
+[2025.12.08-00.58.17:071][767]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.08-00.58.19:049][784]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:9
+[2025.12.08-00.58.19:816][797]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.20:344][813]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:11
+[2025.12.08-00.58.20:512][818]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.20:696][824]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.20:832][828]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:9
+[2025.12.08-00.58.20:994][833]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.21:157][838]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:3
+[2025.12.08-00.58.21:328][843]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.21:520][849]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:10
+[2025.12.08-00.58.21:661][853]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:6
+[2025.12.08-00.58.21:850][859]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:5
+[2025.12.08-00.58.22:018][864]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:6
+[2025.12.08-00.58.22:213][870]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.22:407][876]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:9
+[2025.12.08-00.58.22:576][881]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:10
+[2025.12.08-00.58.22:772][887]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.22:983][893]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:5
+[2025.12.08-00.58.23:155][898]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.23:320][903]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.23:500][908]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:5
+[2025.12.08-00.58.23:680][913]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:10
+[2025.12.08-00.58.23:862][918]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.24:054][924]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:11
+[2025.12.08-00.58.24:247][929]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.24:409][934]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:3
+[2025.12.08-00.58.24:576][939]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:3
+[2025.12.08-00.58.24:748][944]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.24:922][949]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.25:118][955]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:6
+[2025.12.08-00.58.25:283][960]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:5
+[2025.12.08-00.58.25:480][966]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.25:657][971]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:3
+[2025.12.08-00.58.25:838][976]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:9
+[2025.12.08-00.58.25:996][981]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:11
+[2025.12.08-00.58.26:181][986]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.26:355][991]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.26:553][997]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.26:750][  3]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:3
+[2025.12.08-00.58.26:941][  9]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.27:103][ 14]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:9
+[2025.12.08-00.58.27:282][ 19]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.27:476][ 25]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.27:629][ 29]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.27:821][ 35]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:6
+[2025.12.08-00.58.27:985][ 40]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:11
+[2025.12.08-00.58.28:148][ 45]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:10
+[2025.12.08-00.58.28:313][ 50]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:5
+[2025.12.08-00.58.28:445][ 54]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:9
+[2025.12.08-00.58.28:640][ 60]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.28:741][ 63]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:9
+[2025.12.08-00.58.28:841][ 66]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:11
+[2025.12.08-00.58.28:939][ 69]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:6
+[2025.12.08-00.58.29:037][ 72]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.29:133][ 75]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:10
+[2025.12.08-00.58.29:231][ 78]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.29:329][ 81]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.29:428][ 84]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:9
+[2025.12.08-00.58.29:528][ 87]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.29:625][ 90]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.29:723][ 93]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.29:824][ 96]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.29:922][ 99]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:3
+[2025.12.08-00.58.30:024][102]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.30:191][107]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:6
+[2025.12.08-00.58.30:288][110]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.30:485][116]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:5
+[2025.12.08-00.58.30:552][118]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.30:717][123]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:11
+[2025.12.08-00.58.31:315][141]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.31:383][143]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:6
+[2025.12.08-00.58.31:578][149]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:6
+[2025.12.08-00.58.31:644][151]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.31:744][154]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:5
+[2025.12.08-00.58.31:856][157]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:2
+[2025.12.08-00.58.31:934][159]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.32:031][162]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:6
+[2025.12.08-00.58.32:092][164]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.32:171][166]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:5
+[2025.12.08-00.58.32:266][169]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:12
+[2025.12.08-00.58.32:371][172]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:10
+[2025.12.08-00.58.32:471][175]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:6
+[2025.12.08-00.58.32:547][177]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.32:681][181]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:8
+[2025.12.08-00.58.32:740][183]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:10
+[2025.12.08-00.58.32:851][186]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:7
+[2025.12.08-00.58.32:914][188]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:9
+[2025.12.08-00.58.32:996][190]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:4
+[2025.12.08-00.58.33:096][193]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:3
+[2025.12.08-00.58.33:154][195]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:9
+[2025.12.08-00.58.33:299][199]LogBlueprintUserMessages: [Exercise07LVL_C_0] ATTACK:10
+[2025.12.08-00.58.34:313][229]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-00.58.34:314][229]LogWorld: BeginTearingDown for /Game/Exercise07/UEDPIE_0_Exercise07LVL
+[2025.12.08-00.58.34:314][229]LogWorld: UWorld::CleanupWorld for Exercise07LVL, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-00.58.34:314][229]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.58.34:314][229]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Exercise07/UEDPIE_0_Exercise07LVL.Exercise07LVL
+[2025.12.08-00.58.34:346][229]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.12.08-00.58.34:359][229]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-00.58.34:418][229]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-00.58.34:419][229]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 13
+[2025.12.08-00.58.34:419][229]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=13, StreamState=4
+[2025.12.08-00.58.34:430][229]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=13, StreamState=2
+[2025.12.08-00.58.34:448][229]LogUObjectHash: Compacting FUObjectHashTables data took   2.03ms
+[2025.12.08-00.58.34:510][230]LogPlayLevel: Display: Destroying online subsystem :Context_30
