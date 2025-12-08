@@ -4820,3 +4820,123 @@ LogConfig: Set CVar [[r.VRS.ContrastAdaptiveShading:1]]
 [2025.12.08-00.58.34:430][229]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=13, StreamState=2
 [2025.12.08-00.58.34:448][229]LogUObjectHash: Compacting FUObjectHashTables data took   2.03ms
 [2025.12.08-00.58.34:510][230]LogPlayLevel: Display: Destroying online subsystem :Context_30
+[2025.12.08-01.00.05:714][681]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.Actor
+[2025.12.08-01.00.05:714][681]LogActorFactory: Actor Factory attempting to spawn Class /Script/Engine.Actor
+[2025.12.08-01.00.05:733][681]LogActorFactory: Actor Factory spawned Class /Script/Engine.Actor as actor: Actor /Game/Exercise07/Exercise07LVL.Exercise07LVL:PersistentLevel.Actor_UAID_046874FFC50465A902_1576902752
+[2025.12.08-01.00.05:733][681]LogActorFactory: Actor Factory spawned Class /Script/Engine.Actor as actor: Actor /Game/Exercise07/Exercise07LVL.Exercise07LVL:PersistentLevel.Actor_UAID_046874FFC50465A902_1576902752
+[2025.12.08-01.00.08:059][745]Cmd: TRANSACTION UNDO
+[2025.12.08-01.00.08:059][745]LogEditorTransaction: Undo Create Actor
+[2025.12.08-01.00.18:147][995]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2025.12.08-01.00.18:147][995]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2025.12.08-01.00.18:148][995]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/Exercise07/Exercise07LVL.Exercise07LVL:PersistentLevel.StaticMeshActor_0
+[2025.12.08-01.00.18:155][995]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/Exercise07/Exercise07LVL.Exercise07LVL:PersistentLevel.StaticMeshActor_0
+[2025.12.08-01.00.23:571][129]LogUObjectHash: Compacting FUObjectHashTables data took   1.80ms
+[2025.12.08-01.00.23:575][129]LogEditorActor: Deleted 0 Actors (0.066 secs)
+[2025.12.08-01.00.23:587][129]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2025.12.08-01.00.23:587][129]LogActorFactory: Actor Factory attempting to spawn StaticMesh /Engine/BasicShapes/Cube.Cube
+[2025.12.08-01.00.23:592][129]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/Exercise07/Exercise07LVL.Exercise07LVL:PersistentLevel.StaticMeshActor_UAID_046874FFC50465A902_1594775753
+[2025.12.08-01.00.23:593][129]LogActorFactory: Actor Factory spawned StaticMesh /Engine/BasicShapes/Cube.Cube as actor: StaticMeshActor /Game/Exercise07/Exercise07LVL.Exercise07LVL:PersistentLevel.StaticMeshActor_UAID_046874FFC50465A902_1594775753
+[2025.12.08-01.00.47:404][558]LogDerivedDataCache: C:/Users/djcyr/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:00.007 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 0 files in 1 folders with total size 0 MiB.
+[2025.12.08-01.01.15:275][214]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 18977.904297
+[2025.12.08-01.01.16:280][217]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2025.12.08-01.01.16:280][217]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 18978.572266, Update Interval: 341.650452
+[2025.12.08-01.01.23:093][316]LogWorld: UWorld::CleanupWorld for World_17, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-01.01.23:093][316]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-01.01.23:209][316]LogUObjectHash: Compacting FUObjectHashTables data took   2.72ms
+[2025.12.08-01.01.25:911][377]LogAssetEditorSubsystem: Opening Asset editor for LevelScriptBlueprint /Game/Exercise07/Exercise07LVL.Exercise07LVL:PersistentLevel.Exercise07LVL
+[2025.12.08-01.01.25:911][377]LogChaosDD: Not creating Chaos Debug Draw Scene for world World_18
+[2025.12.08-01.03.27:534][367]LogUObjectHash: Compacting FUObjectHashTables data took   1.92ms
+[2025.12.08-01.03.29:338][459]LogUObjectHash: Compacting FUObjectHashTables data took   2.47ms
+[2025.12.08-01.03.30:637][459]LogSlate: Window 'Save Content' being destroyed
+[2025.12.08-01.03.30:662][459]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.08-01.03.30:852][459]LogUObjectHash: Compacting FUObjectHashTables data took   0.98ms
+[2025.12.08-01.03.30:876][459]LogSavePackage: Moving output files for package: /Game/Exercise07/Exercise07LVL
+[2025.12.08-01.03.30:877][459]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/Exercise07LVL1DB22E6D4ED1198EC931CA98E82B1647.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/Exercise07/Exercise07LVL.umap'
+[2025.12.08-01.03.30:888][459]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2025.12.08-01.03.30:893][459]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/6/YZ/5KLYKPAR6WSBD5V3Z42K9O
+[2025.12.08-01.03.30:893][459]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/5KLYKPAR6WSBD5V3Z42K9O8705A9E846EF41E60A94FB8912102225.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/6/YZ/5KLYKPAR6WSBD5V3Z42K9O.uasset'
+[2025.12.08-01.03.30:900][459]LogFileHelpers: InternalPromptForCheckoutAndSave took 11.843 ms (total: 18.0 sec)
+[2025.12.08-01.03.30:903][459]LogFileHelpers: Saving map 'Exercise07LVL' took 0.135
+[2025.12.08-01.03.30:908][459]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/Exercise07/Exercise07LVL/6/YZ/5KLYKPAR6WSBD5V3Z42K9O
+[2025.12.08-01.03.30:909][459]LogSavePackage: Moving '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/5KLYKPAR6WSBD5V3Z42K9OB882CB7242E7574E37BE48AEC6E12D66.tmp' to '../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Content/__ExternalActors__/Exercise07/Exercise07LVL/6/YZ/5KLYKPAR6WSBD5V3Z42K9O.uasset'
+[2025.12.08-01.03.30:932][459]LogFileHelpers: InternalPromptForCheckoutAndSave took 268.684 ms (total: 18.2 sec)
+[2025.12.08-01.03.31:027][459]LogContentValidation: Display: Starting to validate 2 assets
+[2025.12.08-01.03.31:027][459]LogContentValidation: Enabled validators:
+[2025.12.08-01.03.31:027][459]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2025.12.08-01.03.31:027][459]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2025.12.08-01.03.31:027][459]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2025.12.08-01.03.31:027][459]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2025.12.08-01.03.31:027][459]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2025.12.08-01.03.31:027][459]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2025.12.08-01.03.31:027][459]AssetCheck: /Game/Exercise07/Exercise07LVL Validating asset
+[2025.12.08-01.03.31:078][459]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../../Users/djcyr/OneDrive/Documents/Unreal Projects/CGT215LabExercises/Labs215/Saved/SourceControl/UncontrolledChangelists.json
+[2025.12.08-01.03.33:537][540]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2025.12.08-01.03.33:547][540]LogContentBundle: [Exercise07LVL(Editor)] Generating Streaming for 0 Content Bundles.
+[2025.12.08-01.03.33:547][540]LogWorldPartition: Display: GenerateStreaming for 'Exercise07LVL' started...
+[2025.12.08-01.03.33:550][540]LogWorldPartition: Display: GenerateStreaming for 'Exercise07LVL' took 1.812 ms (total: 25.964 ms)
+[2025.12.08-01.03.33:550][540]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2025.12.08-01.03.33:550][540]LogPlayLevel: Display: Creating online subsystem for client :Context_32
+[2025.12.08-01.03.33:557][540]LogOnline: OSS: Created online subsystem instance for: :Context_32
+[2025.12.08-01.03.33:590][541]LogPlayLevel: Creating play world package: /Game/Exercise07/UEDPIE_0_Exercise07LVL
+[2025.12.08-01.03.33:603][541]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2025.12.08-01.03.33:604][541]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 3.300 ms (total: 20.721 ms)
+[2025.12.08-01.03.33:608][541]LogPlayLevel: PIE: StaticDuplicateObject took: (0.014243s)
+[2025.12.08-01.03.33:608][541]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/Exercise07/Exercise07LVL.Exercise07LVL to /Game/Exercise07/UEDPIE_0_Exercise07LVL.Exercise07LVL (0.014452s)
+[2025.12.08-01.03.33:651][541]LogUObjectHash: Compacting FUObjectHashTables data took   1.76ms
+[2025.12.08-01.03.33:654][541]LogChaosDD: Creating Chaos Debug Draw Scene for world Exercise07LVL
+[2025.12.08-01.03.33:657][541]LogWorldPartition: ULevel::OnLevelLoaded(Exercise07LVL)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2025.12.08-01.03.33:657][541]LogWorldPartition: Display: WorldPartition initialize started...
+[2025.12.08-01.03.33:657][541]LogWorldPartition: UWorldPartition::Initialize : World = /Game/Exercise07/UEDPIE_0_Exercise07LVL.Exercise07LVL, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2025.12.08-01.03.33:657][541]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2025.12.08-01.03.33:659][541]LogWorldPartition: Display: WorldPartition initialize took 2.069 ms (total: 1.21 sec)
+[2025.12.08-01.03.33:659][541]LogPlayLevel: PIE: World Init took: (0.004781s)
+[2025.12.08-01.03.33:660][541]LogAudio: Display: Creating Audio Device:                 Id: 14, Scope: Unique, Realtime: True
+[2025.12.08-01.03.33:660][541]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2025.12.08-01.03.33:660][541]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2025.12.08-01.03.33:660][541]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2025.12.08-01.03.33:660][541]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2025.12.08-01.03.33:660][541]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2025.12.08-01.03.33:660][541]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2025.12.08-01.03.33:660][541]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2025.12.08-01.03.33:660][541]LogAudio: Display: AudioDevice MaxSources: 32
+[2025.12.08-01.03.33:660][541]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2025.12.08-01.03.33:661][541]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2025.12.08-01.03.33:661][541]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2025.12.08-01.03.33:664][541]LogAudioMixer: Display: Initializing audio mixer using platform API: 'XAudio2'
+[2025.12.08-01.03.33:704][541]LogAudioMixer: Display: Using Audio Hardware Device Speakers (Realtek(R) Audio)
+[2025.12.08-01.03.33:710][541]LogAudioMixer: Display: Initializing Sound Submixes...
+[2025.12.08-01.03.33:710][541]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2025.12.08-01.03.33:710][541]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2025.12.08-01.03.33:725][541]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called. InstanceID=14
+[2025.12.08-01.03.33:725][541]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=14
+[2025.12.08-01.03.33:733][541]LogInit: FAudioDevice initialized with ID 14.
+[2025.12.08-01.03.33:734][541]LogAudio: Display: Audio Device (ID: 14) registered with world 'Exercise07LVL'.
+[2025.12.08-01.03.33:734][541]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 14
+[2025.12.08-01.03.33:734][541]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=14
+[2025.12.08-01.03.33:736][541]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time. InstanceID=14
+[2025.12.08-01.03.33:748][541]LogLoad: Game class is 'BP_ThirdPersonGameMode_C'
+[2025.12.08-01.03.33:757][541]LogWorld: Bringing World /Game/Exercise07/UEDPIE_0_Exercise07LVL.Exercise07LVL up for play (max tick rate 60) at 2025.12.07-20.03.33
+[2025.12.08-01.03.33:757][541]LogWorld: Bringing up level for play took: 0.007291
+[2025.12.08-01.03.33:775][541]PIE: Server logged in
+[2025.12.08-01.03.33:779][541]PIE: Play in editor total start time 0.233 seconds.
+[2025.12.08-01.03.34:416][542]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2025.12.08-01.03.46:355][832]LogBlueprintUserMessages: [Exercise07LVL_C_1] ATTACK:6
+[2025.12.08-01.03.46:523][837]LogBlueprintUserMessages: [Exercise07LVL_C_1] ATTACK:7
+[2025.12.08-01.03.46:666][841]LogBlueprintUserMessages: [Exercise07LVL_C_1] ATTACK:6
+[2025.12.08-01.03.46:812][845]LogBlueprintUserMessages: [Exercise07LVL_C_1] ATTACK:8
+[2025.12.08-01.03.46:954][849]LogBlueprintUserMessages: [Exercise07LVL_C_1] ATTACK:2
+[2025.12.08-01.03.47:561][865]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-01.03.47:561][865]LogWorld: BeginTearingDown for /Game/Exercise07/UEDPIE_0_Exercise07LVL
+[2025.12.08-01.03.47:561][865]LogWorld: UWorld::CleanupWorld for Exercise07LVL, bSessionEnded=true, bCleanupResources=true
+[2025.12.08-01.03.47:562][865]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-01.03.47:562][865]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/Exercise07/UEDPIE_0_Exercise07LVL.Exercise07LVL
+[2025.12.08-01.03.47:607][865]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2025.12.08-01.03.47:624][865]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2025.12.08-01.03.47:668][865]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2025.12.08-01.03.47:668][865]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 14
+[2025.12.08-01.03.47:668][865]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=14, StreamState=4
+[2025.12.08-01.03.47:673][865]LogAudioMixer: Display: FMixerPlatformXAudio2::StopAudioStream() called. InstanceID=14, StreamState=2
+[2025.12.08-01.03.47:684][865]LogUObjectHash: Compacting FUObjectHashTables data took   2.01ms
+[2025.12.08-01.03.47:737][866]LogPlayLevel: Display: Destroying online subsystem :Context_32
